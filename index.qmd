@@ -1,5 +1,5 @@
 ---
-title: "Pablo [Villacampa Portuguez]"
+title: "Pablo Villacampa Portuguez"
 image: images/profile.jpg   # TODO: sube tu foto a images/profile.jpg
 about:
   template: trestles
@@ -8,7 +8,7 @@ about:
   links:
     - icon: envelope
       text: Email
-      href: "mailto:TU_EMAIL@ejemplo.com" 
+      href: "mailto:pablo.villacampa@pucp.edu.pe" 
     - icon: file-earmark-pdf
       text: CV
       href: files/cv.pdf
@@ -20,19 +20,19 @@ about:
       href: "https://www.linkedin.com/in/TU_PERFIL"  # TODO (o borra este bloque)
 ---
 
-<!-- TODO: reemplaza este texto por tu presentación (3-5 frases). -->
-I am an applicant to Ph.D. programs in Economics. My research interests lie in
-**[FIELD 1]** and **[FIELD 2]**, with a particular focus on **[TOPIC]**.
+Welcome to the personal website of **Pablo Villacampa Portuguez**.
+I'm an economist, always learning, there are no limits.
 
-I currently work as **[POSITION]** at **[INSTITUTION]**. Previously, I earned
-a **[DEGREE]** in **[FIELD]** from **[UNIVERSITY]**.
+I currently work as an investment analyst focused on public-private
+investment. My work emphasizes applied macroeconometrics, using
+Python and R for empirical analysis.
+
+I hold an M.A. in Economics from the Pontificia Universidad Católica
+del Perú (PUCP).
 
 ## Research Interests
 
 [FIELD 1] · [FIELD 2] · [FIELD 3]
 
 ## Education
-
-**[DEGREE]**, [UNIVERSITY] · [YEAR]
-
-**[DEGREE]**, [UNIVERSITY] · [YEAR]
+M.A in Economics, Pontificia Universidad Católica del Perú (PUCP)
