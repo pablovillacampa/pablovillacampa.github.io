@@ -1,0 +1,39 @@
+---
+title: "Pablo [APELLIDO]"
+subtitle: "Prospective Ph.D. Student in Economics"
+image: images/profile.jpg   # TODO: sube tu foto a images/profile.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: Email
+      href: "mailto:TU_EMAIL@ejemplo.com" 
+    - icon: file-earmark-pdf
+      text: CV
+      href: files/cv.pdf
+    - icon: github
+      text: GitHub
+      href: "https://github.com/pablovillacampa"   
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://www.linkedin.com/in/TU_PERFIL"  # TODO (o borra este bloque)
+---
+
+<!-- TODO: reemplaza este texto por tu presentación (3-5 frases). -->
+I am an applicant to Ph.D. programs in Economics. My research interests lie in
+**[FIELD 1]** and **[FIELD 2]**, with a particular focus on **[TOPIC]**.
+
+I currently work as **[POSITION]** at **[INSTITUTION]**. Previously, I earned
+a **[DEGREE]** in **[FIELD]** from **[UNIVERSITY]**.
+
+## Research Interests
+
+[FIELD 1] · [FIELD 2] · [FIELD 3]
+
+## Education
+
+**[DEGREE]**, [UNIVERSITY] · [YEAR]
+
+**[DEGREE]**, [UNIVERSITY] · [YEAR]

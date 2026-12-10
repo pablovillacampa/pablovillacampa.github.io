@@ -1,0 +1,31 @@
+---
+title: "Research"
+---
+
+<!-- TODO: añade tus trabajos. Copia un bloque ::: {.paper} por cada uno. -->
+
+## Working Papers
+
+::: {.paper}
+[**[PAPER TITLE]**]{.title}  
+[with [COAUTHOR] · [YEAR]]{.meta}  
+[[PDF](files/paper1.pdf)]{.meta}
+
+<details><summary>Abstract</summary>
+[ABSTRACT]
+</details>
+:::
+
+## Work in Progress
+
+::: {.paper}
+[**[PROJECT TITLE]**]{.title}  
+[[SHORT DESCRIPTION]]{.meta}
+:::
+
+## Undergraduate / Master's Thesis
+
+::: {.paper}
+[**[THESIS TITLE]**]{.title}  
+[Advisor: [NAME] · [UNIVERSITY] · [YEAR]]{.meta}
+:::

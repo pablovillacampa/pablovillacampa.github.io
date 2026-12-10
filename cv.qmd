@@ -1,0 +1,25 @@
+---
+title: "Curriculum Vitae"
+---
+
+[Download my CV (PDF)](files/cv.pdf){.btn .btn-primary}
+<!-- TODO: guarda tu CV como files/cv.pdf -->
+
+## Education
+
+- **[DEGREE]**, [UNIVERSITY], [YEAR]
+- **[DEGREE]**, [UNIVERSITY], [YEAR]
+
+## Experience
+
+- **[POSITION]**, [INSTITUTION], [YEARS]
+- **Research Assistant** to [PROFESSOR], [UNIVERSITY], [YEARS]
+
+## Honors and Awards
+
+- [AWARD], [YEAR]
+
+## Skills
+
+- **Programming:** [Stata, R, Python, MATLAB, ...]
+- **Languages:** Spanish (native), English ([LEVEL])

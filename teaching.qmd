@@ -1,0 +1,10 @@
+---
+title: "Teaching"
+---
+
+<!-- TODO: si no tienes docencia, puedes renombrar esta página a "Projects" o borrarla del menú en _quarto.yml -->
+
+## Teaching Assistant
+
+- **[COURSE NAME]**, [UNIVERSITY], [SEMESTER YEAR] — Instructor: [NAME]
+- **[COURSE NAME]**, [UNIVERSITY], [SEMESTER YEAR] — Instructor: [NAME]
