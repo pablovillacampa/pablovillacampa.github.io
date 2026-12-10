@@ -1,0 +1,32 @@
+---
+title: "Links"
+subtitle: "Resources I like and recommend"
+---
+
+<!--
+CÓMO AGREGAR UN ENLACE:
+Copia una línea como esta dentro de la categoría que quieras y cambia el texto:
+
+- [Nombre del sitio](https://direccion.com) — Por qué lo recomiendo.
+
+Para crear una categoría nueva, escribe una línea que empiece con "## ".
+-->
+
+## Economics
+
+- [NBER Working Papers](https://www.nber.org/papers) — New research in economics, before publication.
+- [VoxEU / CEPR](https://cepr.org/voxeu) — Research-based policy analysis by leading economists.
+- [BCRP Statistics](https://estadisticas.bcrp.gob.pe/estadisticas/series/) — Peru's macroeconomic time series.
+
+## Econometrics & Data
+
+- [QuantEcon](https://quantecon.org/) — Open lectures on quantitative economics in Python and Julia.
+- [FRED](https://fred.stlouisfed.org/) — Thousands of economic data series, free to download.
+
+## Tools
+
+- [Quarto](https://quarto.org/) — The tool behind this website.
+
+## Music
+
+- [EJEMPLO: tu sitio favorito sobre vinilos](https://ejemplo.com) — Cámbialo o bórralo.
