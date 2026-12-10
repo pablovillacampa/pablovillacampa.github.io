@@ -1,6 +1,5 @@
 ---
-title: "Pablo [APELLIDO]"
-subtitle: "Prospective Ph.D. Student in Economics"
+title: "Pablo [Villacampa Portuguez]"
 image: images/profile.jpg   # TODO: sube tu foto a images/profile.jpg
 about:
   template: trestles
