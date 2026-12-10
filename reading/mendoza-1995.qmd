@@ -100,8 +100,8 @@ against reading weak co-movement as evidence of credit constraints.
 The limitations reflect the computational limits of the time. Shocks follow
 two-state Markov chains with a common persistence parameter, labor and capital
 are largely immobile across sectors, and the data are annual. Later work
-questioned the size of the TOT contribution. Using SVARs, Schmitt-Grohé and
-Uribe (2018, *IER*) find that TOT shocks explain only about 10 percent of output
+questioned the size of the TOT contribution. Using SVARs, [Schmitt-Grohé and
+Uribe (2018, *IER*)](https://doi.org/10.1111/iere.12263) find that TOT shocks explain only about 10 percent of output
 variance in emerging and poor countries, far less than calibrated models
 imply. Reconciling these two views is still an open question.
 
