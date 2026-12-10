@@ -20,19 +20,28 @@ about:
       href: "https://www.linkedin.com/in/TU_PERFIL"  # TODO (o borra este bloque)
 ---
 
-Welcome to the personal website of **Pablo Villacampa Portuguez**.
-I'm an economist, always learning, there are no limits.
+Welcome to my personal website.
 
-I currently work as an investment analyst focused on public-private
-investment. My work emphasizes applied macroeconometrics, using
+I'm an economist. I currently work as an investment analyst focused on public-private
+investment. 
+
+My work emphasizes applied macroeconometrics, using
 Python and R for empirical analysis.
+
+Always learning, there are no limits.
 
 I hold an M.A. in Economics from the Pontificia Universidad Católica
 del Perú (PUCP).
 
 ## Research Interests
 
-[FIELD 1] · [FIELD 2] · [FIELD 3]
+Macroeconomics
+Time Series Econometrics
+Bayesian Methods 
+Data Science
+Public - Private Invesment
 
 ## Education
 M.A in Economics, Pontificia Universidad Católica del Perú (PUCP)
+B.A in Economics, Universidad Nacional Federico Villarreal (UNFV)
+
