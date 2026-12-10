@@ -1,10 +1,15 @@
 ---
-title: "Teaching"
+title: "Teaching & Talks"
 ---
 
-<!-- TODO: si no tienes docencia, puedes renombrar esta página a "Projects" o borrarla del menú en _quarto.yml -->
+## Teaching
 
-## Teaching Assistant
+- **Econometrics** and **Macroeconomics**, Universidad Privada del Norte (UPN),
+  Pontificia Universidad Católica del Perú (PUCP) and Universidad Nacional
+  Federico Villarreal (UNFV)
+<!-- TODO: añade tu rol (instructor o jefe de práctica) y los semestres -->
 
-- **[COURSE NAME]**, [UNIVERSITY], [SEMESTER YEAR] — Instructor: [NAME]
-- **[COURSE NAME]**, [UNIVERSITY], [SEMESTER YEAR] — Instructor: [NAME]
+## Talks
+
+- **Works for Taxes (Obras por Impuestos)**, National Meeting of Regional
+  Governments, Cusco

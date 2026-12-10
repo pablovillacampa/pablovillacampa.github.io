@@ -7,19 +7,50 @@ title: "Curriculum Vitae"
 
 ## Education
 
-- **[DEGREE]**, [UNIVERSITY], [YEAR]
-- **[DEGREE]**, [UNIVERSITY], [YEAR]
+- **M.A. in Economics**, Pontificia Universidad Católica del Perú (PUCP).
+  Thesis: *Terms-of-Trade Fluctuations and the Current Account in Peru: 1993–2019*, advised by Juan Carlos Aquino Chávez.
+- **B.A. in Economics**, Universidad Nacional Federico Villarreal (UNFV).
+  Ranked 7th of 200+ graduates (top 10%); first in cohort in the first year.
 
-## Experience
+## Professional Experience
 
-- **[POSITION]**, [INSTITUTION], [YEARS]
-- **Research Assistant** to [PROFESSOR], [UNIVERSITY], [YEARS]
+**Economic Specialist**, Directorate of Communications Investment Management,
+Ministry of Transport and Communications (MTC) · 2024–present
 
-## Honors and Awards
+- Appraise and monitor mandatory investment commitments tied to radio-spectrum
+  concessions: about USD 691 million in the AWS-3 and 2.3 GHz bands and USD 503
+  million in the 3.5 GHz band.
+- Helped draft, launch and evaluate the Special Allocation Mechanism for the
+  3.5 GHz band.
+- Assess the National Fiber-Optic Backbone Network PPP, Works for Taxes projects
+  and the early VAT recovery regime, coordinating with ProInversión, MEF, BCRP,
+  the World Bank and CAF.
 
-- [AWARD], [YEAR]
+**Economic and Financial Modeling**, National Telecommunications Program (PRONATEL) · 2020–2023
+
+- Built demand, CAPEX–OPEX and social-value models for regional broadband projects in 21 regions.
+- Led the appraisal of the Napo–Putumayo and Manseriche projects (about USD 150 million).
+- Aligned the World Bank-financed 911 Project with Invierte.pe.
+
+**Investment Projects and Tenders**, Grupo Mabe · 2015–2019
+
+- Formulated private investment projects and prepared bids for public and private tenders.
+
+## Publications and Presentations
+
+- "Terms-of-Trade Fluctuations and the Current Account in Peru: 1993–2019."
+  *Economía* (PUCP), 47(93), 89–124, 2024.
+- PUCP International Conference on Economic Development, 2023.
+- Speaker on Works for Taxes, National Meeting of Regional Governments, Cusco.
+
+## Additional Training
+
+- Graduate courses from PUCP's M.Sc. in Statistics: Linear Models I, Statistical Inference.
+- MEF Specialization Program on Multiannual Programming and Investment Management (2024).
+- PPP, Works for Taxes and Asset Project design and appraisal; project finance (ESAN);
+  project financial modeling (Universidad del Pacífico).
 
 ## Skills
 
-- **Programming:** [Stata, R, Python, MATLAB, ...]
-- **Languages:** Spanish (native), English ([LEVEL])
+- **Programming:** R, Python, Stata, EViews, Matlab
+- **Languages:** Spanish (native), English

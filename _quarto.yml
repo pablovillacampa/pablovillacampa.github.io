@@ -3,7 +3,7 @@ project:
   output-dir: _site
 
 website:
-  title: "Pablo [APELLIDO]"            # TODO: tu nombre completo
+  title: "Pablo Villacampa Portuguez"
   site-url: "https://pablovillacampa.github.io"
   navbar:
     left:
@@ -14,14 +14,14 @@ website:
       - href: cv.qmd
         text: CV
       - href: teaching.qmd
-        text: Teaching
+        text: Teaching & Talks
     right:
       - icon: envelope
-        href: "mailto:TU_EMAIL@ejemplo.com"   # TODO
+        href: "mailto:pablo.villacampa@pucp.edu.pe"
       - icon: github
         href: "https://github.com/pablovillacampa"
   page-footer:
-    center: "© 2026 Pablo [APELLIDO] · Built with [Quarto](https://quarto.org)"
+    center: "© 2026 Pablo Villacampa Portuguez · Built with [Quarto](https://quarto.org)"
 
 format:
   html:

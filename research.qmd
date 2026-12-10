@@ -2,30 +2,45 @@
 title: "Research"
 ---
 
-<!-- TODO: añade tus trabajos. Copia un bloque ::: {.paper} por cada uno. -->
-
-## Working Papers
+## Publications
 
 ::: {.paper}
-[**[PAPER TITLE]**]{.title}  
-[with [COAUTHOR] · [YEAR]]{.meta}  
-[[PDF](files/paper1.pdf)]{.meta}
+[**Terms-of-Trade Fluctuations and the Current Account in Peru: 1993–2019**]{.title}  
+[*Economía* (PUCP), 47(93), 89–124, 2024 · Presented at the PUCP International Conference on Economic Development (2023)]{.meta}
+<!-- TODO: añade el enlace al artículo, p. ej. [Article](https://...) -->
 
 <details><summary>Abstract</summary>
-[ABSTRACT]
+This paper tests the Harberger–Laursen–Metzler effect for Peru, examining how
+terms-of-trade shocks are transmitted to the current account through the
+savings–investment gap. It is based on my M.A. thesis at PUCP, supervised by
+Juan Carlos Aquino Chávez.
 </details>
 :::
 
-## Work in Progress
+## Research Agenda
+
+My agenda links open-economy macroeconomics with infrastructure investment
+appraisal. The central question is how external shocks affect the volume,
+modality and social return of infrastructure investment in commodity-exporting
+countries, and which institutional design best shields it from the cycle.
 
 ::: {.paper}
-[**[PROJECT TITLE]**]{.title}  
-[[SHORT DESCRIPTION]]{.meta}
+[**1. External cycle and infrastructure investment**]{.title}  
+[How terms-of-trade shocks are transmitted to public and public-private
+investment, using structural VARs and small open economy DSGE models calibrated
+for Peru and other Latin American economies.]{.meta}
 :::
 
-## Undergraduate / Master's Thesis
+::: {.paper}
+[**2. Investment modalities and social value**]{.title}  
+[A comparison of PPPs, Asset Projects and Works for Taxes in efficiency, cost
+overruns, delays and contingent liabilities, using Invierte.pe microdata and
+concession contracts with quasi-experimental methods and cost-benefit analysis.]{.meta}
+:::
 
 ::: {.paper}
-[**[THESIS TITLE]**]{.title}  
-[Advisor: [NAME] · [UNIVERSITY] · [YEAR]]{.meta}
+[**3. The impact of digital connectivity**]{.title}  
+[The effect of regional broadband projects and spectrum coverage obligations on
+productivity, education and access to services, using difference-in-differences
+and synthetic control designs.]{.meta}
 :::

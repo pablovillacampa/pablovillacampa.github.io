@@ -1,5 +1,6 @@
 ---
 title: "Pablo Villacampa Portuguez"
+subtitle: "Economist · Open-Economy Macroeconomics & Infrastructure Investment"
 image: images/profile.jpg   # TODO: sube tu foto a images/profile.jpg
 about:
   template: trestles
@@ -8,31 +9,62 @@ about:
   links:
     - icon: envelope
       text: Email
-      href: "mailto:pablo.villacampa@pucp.edu.pe" 
+      href: "mailto:pablo.villacampa@pucp.edu.pe"
     - icon: file-earmark-pdf
       text: CV
       href: files/cv.pdf
     - icon: github
       text: GitHub
-      href: "https://github.com/pablovillacampa"   
-    - icon: linkedin
-      text: LinkedIn
-      href: "https://www.linkedin.com/in/TU_PERFIL"  # TODO (o borra este bloque)
+      href: "https://github.com/pablovillacampa"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0001-5459-0275"
 ---
 
-Welcome to the personal website of **Pablo Villacampa Portuguez**.
-I'm an economist, always learning, there are no limits.
+I am an economist working at the intersection of **open-economy macroeconomics**
+and **infrastructure investment**. My research asks how external shocks,
+especially terms-of-trade shocks, shape the volume, modality and social return
+of infrastructure investment in commodity-exporting economies, and which
+institutional designs best shield that investment from the cycle.
 
-I currently work as an investment analyst focused on public-private
-investment. My work emphasizes applied macroeconometrics, using
-Python and R for empirical analysis.
+Since 2024 I have been an **Economic Specialist at Peru's Ministry of Transport
+and Communications (MTC)**, where I appraise and monitor spectrum-linked
+telecommunications investment commitments worth nearly **USD 1.2 billion**.
+Before that, at the National Telecommunications Program (PRONATEL), I built the
+economic and financial models behind regional broadband projects in 21 regions
+of Peru.
 
-I hold an M.A. in Economics from the Pontificia Universidad Católica
-del Perú (PUCP).
+I hold an **M.A. in Economics from the Pontificia Universidad Católica del Perú
+(PUCP)**. My thesis on terms-of-trade shocks and the current account was
+published in *Economía* (2024). I am currently applying to Ph.D. programs in
+Economics.
+
+::: {.stats}
+::: {.stat}
+[7+]{.num}
+[years appraising public and PPP investment]{.lbl}
+:::
+::: {.stat}
+[USD 1.2B]{.num}
+[in investment commitments monitored]{.lbl}
+:::
+::: {.stat}
+[21]{.num}
+[regions covered by broadband models]{.lbl}
+:::
+::: {.stat}
+[2024]{.num}
+[peer-reviewed article in *Economía*]{.lbl}
+:::
+:::
 
 ## Research Interests
 
-[FIELD 1] · [FIELD 2] · [FIELD 3]
+Open-Economy Macroeconomics · Infrastructure & Public Investment ·
+Public-Private Partnerships · Applied Macroeconometrics · Digital Connectivity
 
 ## Education
-M.A in Economics, Pontificia Universidad Católica del Perú (PUCP)
+
+**M.A. in Economics**, Pontificia Universidad Católica del Perú (PUCP)
+
+**B.A. in Economics**, Universidad Nacional Federico Villarreal (UNFV), top 10% of the class

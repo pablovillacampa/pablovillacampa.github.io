@@ -8,3 +8,8 @@ $font-family-sans-serif: "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
 .paper { margin-bottom: 1.4rem; }
 .paper .title { font-weight: 600; }
 .paper .meta { color: #6c757d; font-size: 0.95em; }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; margin: 2rem 0 1rem; }
+.stat { background: #fff; border-left: 4px solid $primary; border-radius: 6px; padding: 0.9rem 1rem; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.stat .num { display: block; font-size: 1.7rem; font-weight: 700; color: $navbar-bg; line-height: 1.1; }
+.stat .lbl { display: block; font-size: 0.88rem; color: #555; margin-top: .3rem; }
