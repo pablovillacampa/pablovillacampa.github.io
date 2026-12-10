@@ -1,0 +1,113 @@
+---
+title: "The Terms of Trade, the Real Exchange Rate, and Economic Fluctuations"
+description: "Enrique G. Mendoza (1995). International Economic Review, 36(1), 101–137."
+date: 2026-12-10
+categories: [Open-Economy Macro, Terms of Trade, Business Cycles]
+---
+
+[Article (JSTOR)](https://www.jstor.org/stable/2527429) · [DOI: 10.2307/2527429](https://doi.org/10.2307/2527429)
+
+## Summary
+
+Mendoza asks how much of the business cycle in small open economies is driven by
+terms-of-trade (TOT) shocks. He answers in two steps. First, he documents
+stylized facts for the G-7 and 23 developing countries using annual,
+HP-filtered data (1955–90 for the G-7, 1960–90 for developing countries).
+Second, he builds a three-sector real business cycle model of a small open
+economy, feeds it TOT shocks of the size observed in the data, and compares
+the simulated moments with the actual ones.
+
+Four facts emerge from the data:
+
+1. TOT shocks are large, persistent and weakly procyclical.
+2. The correlation between the trade balance and the TOT is low and positive
+   (a Harberger–Laursen–Metzler effect), and it does not fall as TOT shocks
+   become more persistent.
+3. Developing countries are more volatile, but volatility ratios,
+   co-movements and persistence look similar across country groups.
+4. Real exchange rates fluctuate a lot and are procyclical.
+
+## The model
+
+Households consume exportables $x$, importables $f$, nontradables $n$ and
+leisure $l$. Tradables combine in Cobb-Douglas form and then aggregate with
+nontradables in a CES composite:
+
+$$
+C_t = \left[ \left(x_t^{a} f_t^{1-a}\right)^{-\mu} + n_t^{-\mu} \right]^{-1/\mu},
+\qquad \text{elasticity of substitution} = \frac{1}{1+\mu}.
+$$
+
+Preferences have an endogenous discount factor (Uzawa-type), which pins down a
+well-defined steady state for net foreign assets under incomplete markets:
+
+$$
+U = E_0 \sum_{t=0}^{\infty} \exp\!\left(-\sum_{\tau=0}^{t-1} v(C_\tau, l_\tau)\right) u(C_t, l_t),
+\qquad v(C, l) = \beta \ln\!\left(1 + C\, l^{\omega}\right).
+$$
+
+Importables are the numeraire and capital is an imported good. With TOT shock
+$e^{p}_t$ around the mean relative price of exportables $p^{x}$, the
+traded-goods resource constraint is
+
+$$
+f_t + e^{p}_t p^{x} x_t = Q\!\left(e^{p}_t p^{x} e^{x}_t (K^{x}_t)^{1-\alpha_x}(L^{x})^{\alpha_x} + e^{f}_t (K^{f}_t)^{1-\alpha_f}(L^{f})^{\alpha_f}\right)
+- K_{t+1} + (1-\delta)K_t - \frac{\phi}{2}\left(K_{t+1}-K_t\right)^2
+- A_{t+1} + (1+r^{*})A_t .
+$$
+
+Agents trade only a one-period risk-free bond $A_t$ at the world rate $r^{*}$,
+so markets are incomplete. Capital adjustment costs ($\phi$) keep investment
+from being too volatile under perfect capital mobility. The model is solved
+exactly by value-function iteration, with shocks following two-state Markov
+chains.
+
+## Main results
+
+- TOT shocks account for roughly 45–60 percent of the observed variability of
+  GDP and the real exchange rate. Productivity shocks still matter.
+- The model reproduces low, positive trade balance–TOT correlations that do not
+  depend on TOT persistence. The key is uncertainty, capital accumulation and
+  the covariance between TOT and productivity shocks, not credit constraints.
+- TOT shocks and productivity shocks have opposite effects: a TOT improvement
+  causes a real appreciation and a positive real interest differential, while a
+  productivity shock does the reverse.
+- Nontradables generate large and weakly correlated deviations from purchasing
+  power parity and real interest parity, as in the data.
+- The welfare cost of consumption volatility remains tiny, so the paper does
+  not solve the puzzle that gains from international asset trade are
+  negligible.
+
+For Peru, the data in Table 1 show a TOT standard deviation of 9.79 percent, a
+first-order autocorrelation of 0.21, and a trade balance–TOT correlation of
+0.26: a clear but modest Harberger–Laursen–Metzler effect.
+
+## My comments
+
+This paper is a cornerstone of the modern literature on the terms of trade and
+the business cycle. It moved the Harberger–Laursen–Metzler debate from
+deterministic endowment models to a quantitative stochastic framework with
+production and investment, and it set the template later used in small open
+economy RBC and DSGE work.
+
+Its main strength is the discipline of the exercise. Mendoza feeds the model
+TOT shocks of the size observed in the data, rather than generating them
+endogenously, and lets the model speak to a broad set of moments across 30
+countries. The finding that the HLM correlation can be low and unrelated to
+shock persistence even with perfect capital mobility is a useful warning
+against reading weak co-movement as evidence of credit constraints.
+
+The limitations reflect the computational limits of the time. Shocks follow
+two-state Markov chains with a common persistence parameter, labor and capital
+are largely immobile across sectors, and the data are annual. Later work
+questioned the size of the TOT contribution. Using SVARs, Schmitt-Grohé and
+Uribe (2018, *IER*) find that TOT shocks explain only about 10 percent of output
+variance in emerging and poor countries, far less than calibrated models
+imply. Reconciling these two views is still an open question.
+
+For my own research, the paper offers a structural mechanism for my M.A.
+work on the savings–investment channel in Peru: TOT shocks move investment
+and savings in opposite directions depending on their persistence, and the
+nontradable sector shapes the real exchange rate response. A natural extension
+is to add public and public-private infrastructure investment as a separate
+capital stock and ask how TOT shocks change its volume and timing.
