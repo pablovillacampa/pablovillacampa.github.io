@@ -2,55 +2,46 @@
 title: "Curriculum Vitae"
 ---
 
-[Download my CV (PDF)](files/cv.pdf){.btn .btn-primary}
-<!-- TODO: guarda tu CV como files/cv.pdf -->
+[Download full CV (PDF)](files/cv.pdf){.btn .btn-primary}
 
 ## Education
 
-- **M.A. in Economics**, Pontificia Universidad Católica del Perú (PUCP).
-  Thesis: *Terms-of-Trade Fluctuations and the Current Account in Peru: 1993–2019*, advised by Juan Carlos Aquino Chávez.
-- **B.A. in Economics**, Universidad Nacional Federico Villarreal (UNFV).
-  Ranked 7th of 200+ graduates (top 10%); first in cohort in the first year.
+- M.A. in Economics, Pontificia Universidad Católica del Perú (PUCP), 2022.
+  Thesis: *Terms-of-Trade Fluctuations and the Current Account in Peru: 1993–2019*. Advisor: Juan Carlos Aquino Chávez.
+  [Thesis](https://hdl.handle.net/20.500.12404/23953)
+- B.A. in Economics, with honors (top 10%), Universidad Nacional Federico Villarreal (UNFV), 2015.
 
 ## Professional Experience
 
-**Economic Specialist**, Directorate of Communications Investment Management,
-Ministry of Transport and Communications (MTC) · 2024–present
+- Economic Specialist, Ministry of Transport and Communications (MTC), Lima · 2024–present.
+  Spectrum concessions and public-private investment portfolio (about USD 1.2 billion); 5G spectrum allocation (3.5 GHz band).
+- Economic Specialist / Analyst, National Telecommunications Program (PRONATEL), Lima · 2020–2023.
+  Broadband and digital connectivity portfolio in 21 regions; economic and financial appraisal.
+- Investment Projects Analyst, Grupo Mabe, Lima · 2015–2019.
 
-- Appraise and monitor mandatory investment commitments tied to radio-spectrum
-  concessions: about USD 691 million in the AWS-3 and 2.3 GHz bands and USD 503
-  million in the 3.5 GHz band.
-- Helped draft, launch and evaluate the Special Allocation Mechanism for the
-  3.5 GHz band.
-- Assess the National Fiber-Optic Backbone Network PPP, Works for Taxes projects
-  and the early VAT recovery regime, coordinating with ProInversión, MEF, BCRP,
-  the World Bank and CAF.
+## Publications
 
-**Economic and Financial Modeling**, National Telecommunications Program (PRONATEL) · 2020–2023
+- Villacampa Portuguez, P. (2024). "Savings, Investment, Terms of Trade, and Sustainability of the Internal Approach: 1993–2019." *Economía*, 47(93), 89–124. [doi:10.18800/economia.202401.004](https://doi.org/10.18800/economia.202401.004)
 
-- Built demand, CAPEX–OPEX and social-value models for regional broadband projects in 21 regions.
-- Led the appraisal of the Napo–Putumayo and Manseriche projects (about USD 150 million).
-- Aligned the World Bank-financed 911 Project with Invierte.pe.
+## Presentations
 
-**Investment Projects and Tenders**, Grupo Mabe · 2015–2019
-
-- Formulated private investment projects and prepared bids for public and private tenders.
-
-## Publications and Presentations
-
-- "Terms-of-Trade Fluctuations and the Current Account in Peru: 1993–2019."
-  *Economía* (PUCP), 47(93), 89–124, 2024.
 - PUCP International Conference on Economic Development, 2023.
-- Speaker on Works for Taxes, National Meeting of Regional Governments, Cusco.
+- National Meeting of Regional Governments, Cusco, 2024. "Developing Communications Projects through Works for Taxes."
 
-## Additional Training
+## Teaching
 
-- Graduate courses from PUCP's M.Sc. in Statistics: Linear Models I, Statistical Inference.
-- MEF Specialization Program on Multiannual Programming and Investment Management (2024).
-- PPP, Works for Taxes and Asset Project design and appraisal; project finance (ESAN);
-  project financial modeling (Universidad del Pacífico).
+- Lecturer, Universidad Privada del Norte (UPN): Econometrics I–II, Macroeconomics · present
+- Teaching Fellow (Predocente), PUCP: Principles of Economics · 2023
+- Teaching Assistant, UNFV: Microeconomics, Topics in Economics III–IV · 2015–2019
+
+## Selected Training
+
+- Neural Networks for Time Series with R and Python, PUCP
+- Graduate courses in Statistics (Linear Models I, Statistical Inference), PUCP
+- Project Finance, ESAN · Financial Modeling of Investment Projects, Universidad del Pacífico
+- Public Investment Management Specialization, Ministry of Economy and Finance (2024)
 
 ## Skills
 
-- **Programming:** R, Python, Stata, EViews, Matlab
-- **Languages:** Spanish (native), English
+- Software: R, Python, Stata, EViews, Matlab, LaTeX
+- Languages: Spanish (native), English (advanced)

@@ -5,9 +5,9 @@ title: "Research"
 ## Publications
 
 ::: {.paper}
-[**Terms-of-Trade Fluctuations and the Current Account in Peru: 1993–2019**]{.title}  
-[*Economía* (PUCP), 47(93), 89–124, 2024 · Presented at the PUCP International Conference on Economic Development (2023)]{.meta}
-<!-- TODO: añade el enlace al artículo, p. ej. [Article](https://...) -->
+[Savings, Investment, Terms of Trade, and Sustainability of the Internal Approach: 1993–2019]{.title}  
+[*Economía* (PUCP), 47(93), 89–124, 2024 · Presented at the PUCP International Conference on Economic Development (2023)]{.meta}  
+[[Article](https://doi.org/10.18800/economia.202401.004)]{.meta}
 
 <details><summary>Abstract</summary>
 This paper tests the Harberger–Laursen–Metzler effect for Peru, examining how
