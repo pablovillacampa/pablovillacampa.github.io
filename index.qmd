@@ -15,18 +15,16 @@ about:
     - icon: github
       text: GitHub
       href: "https://github.com/pablovillacampa"   
-    - icon: linkedin
-      text: LinkedIn
-      href: "https://www.linkedin.com/in/TU_PERFIL"  # TODO (o borra este bloque)
+   
 ---
-I am an economist with a particular interest in **open-economy
-macroeconomics** and **infrastructure investment**. My research focuses on
+I am an economist with a particular interest in open-economy
+macroeconomics and infrastructure investment. My research focuses on
 how external shocks, especially terms-of-trade shocks, shape the volume,
 modality and social return of infrastructure investment in commodity-exporting
 economies.
 
-I teach **Econometrics I and II** and **Macroeconomics**, and I work as an
-**Economist at Peru's Ministry of Transport and Communications (MTC)**,
+I teach Econometrics I and II and Macroeconomics, and I work as an
+Economist at Peru's Ministry of Transport and Communications (MTC),
 focusing on telecommunications investment.
 
 My work emphasizes applied macroeconometrics, using
