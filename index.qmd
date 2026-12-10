@@ -19,19 +19,22 @@ about:
       text: LinkedIn
       href: "https://www.linkedin.com/in/TU_PERFIL"  # TODO (o borra este bloque)
 ---
+I am an economist with a particular interest in **open-economy
+macroeconomics** and **infrastructure investment**. My research focuses on
+how external shocks, especially terms-of-trade shocks, shape the volume,
+modality and social return of infrastructure investment in commodity-exporting
+economies.
 
-Welcome to my personal website.
-
-I'm an economist. I currently work as an investment analyst focused on public-private
-investment. 
+I teach **Econometrics I and II** and **Macroeconomics**, and I work as an
+**Economist at Peru's Ministry of Transport and Communications (MTC)**,
+focusing on telecommunications investment.
 
 My work emphasizes applied macroeconometrics, using
 Python and R for empirical analysis.
 
 Always learning, there are no limits.
 
-I hold an M.A. in Economics from the Pontificia Universidad Católica
-del Perú (PUCP).
+
 
 ## Research Interests
 
