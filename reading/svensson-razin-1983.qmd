@@ -72,9 +72,3 @@ model cannot capture the investment response to terms-of-trade shocks, which
 is large in commodity exporters. It also has perfect foresight and perfect
 capital mobility, and no nontradable goods, so it says little about the real
 exchange rate.
-
-This paper is the theoretical foundation of my M.A. thesis on the
-savings–investment channel in Peru. Its prediction that temporary shocks
-should move the current account more than permanent ones is directly
-testable with Peruvian data, and adding investment is the natural step to
-connect it with my interest in infrastructure.

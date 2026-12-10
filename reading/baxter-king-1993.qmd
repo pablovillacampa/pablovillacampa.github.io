@@ -64,9 +64,3 @@ multipliers rely on a strong wealth effect on labor supply, so consumption
 falls after a spending increase, which conflicts with much of the later VAR
 evidence. There are also no nominal rigidities, liquidity constraints or open
 economy features.
-
-For my research, this is the most relevant paper on the macroeconomic return
-of public infrastructure. Combining the Baxter–King treatment of public
-capital with a small open economy exposed to terms-of-trade shocks, as in
-[Mendoza (1995)](mendoza-1995.qmd), would let me study how the external cycle
-changes the timing and return of infrastructure investment in Peru.

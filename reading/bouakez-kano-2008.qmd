@@ -253,11 +253,3 @@ given in net output. The Cobb-Douglas structure fixes the elasticities of
 substitution at one, and the calibrated $\gamma$ partly determines the
 answer. A rejection of the cross-equation restrictions also says the model
 is wrong, but not which part.
-
-For my research, this paper is central. Peru is a much more commodity-dependent
-economy than Canada, Australia or the United Kingdom, with a consumption basket
-that is far from its export basket. That suggests a lower $\gamma$ and,
-potentially, a stronger HLM effect. Estimating this present-value model for
-Peru, and adding an investment channel, would test whether the weak HLM
-result is specific to advanced economies, and would extend the
-savings–investment evidence from my M.A. thesis.

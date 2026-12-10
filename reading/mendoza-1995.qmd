@@ -104,10 +104,3 @@ questioned the size of the TOT contribution. Using SVARs, [Schmitt-Grohé and
 Uribe (2018, *IER*)](https://doi.org/10.1111/iere.12263) find that TOT shocks explain only about 10 percent of output
 variance in emerging and poor countries, far less than calibrated models
 imply. Reconciling these two views is still an open question.
-
-For my own research, the paper offers a structural mechanism for my M.A.
-work on the savings–investment channel in Peru: TOT shocks move investment
-and savings in opposite directions depending on their persistence, and the
-nontradable sector shapes the real exchange rate response. A natural extension
-is to add public and public-private infrastructure investment as a separate
-capital stock and ask how TOT shocks change its volume and timing.

@@ -88,10 +88,3 @@ borrowing constraints or questions about the level of debt and welfare, the
 closing device can matter. In particular, the debt-elastic premium has an
 economic interpretation of its own (country risk), and in models of sovereign
 spreads it is no longer a neutral technical device.
-
-For my research, the paper is directly useful. [Mendoza (1995)](mendoza-1995.qmd) closes his model
-with an endogenous discount factor, while most estimated small open economy
-DSGE models use a debt-elastic premium. Knowing that both deliver similar
-dynamics lets me choose the simplest option when building a model for Peru
-with terms-of-trade shocks, and treat the premium as a channel worth
-estimating, since country risk is relevant for commodity exporters.
