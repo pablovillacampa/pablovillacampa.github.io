@@ -17,7 +17,7 @@ about:
       href: "https://github.com/pablovillacampa"   
    
 ---
-I am an economist with a particular interest in open-economy
+I'm  an Economist with a particular interest in open-economy
 macroeconomics and infrastructure investment. 
 
 My research focuses on how external shocks, especially terms-of-trade shocks, shape the volume,
@@ -31,7 +31,7 @@ focusing on telecommunications investment.
 My work emphasizes applied macroeconometrics, using
 Python and R for empirical analysis.
 
-Outside of research, I love listening to music on vinyl records {{< bi vinyl-fill >}}.
+Outside of research, I love listening to music on vinyl records. 🎶
 
 Always learning, there are no limits.
 
