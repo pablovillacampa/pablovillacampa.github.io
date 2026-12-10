@@ -18,18 +18,20 @@ about:
    
 ---
 I am an economist with a particular interest in open-economy
-macroeconomics and infrastructure investment. My research focuses on
-how external shocks, especially terms-of-trade shocks, shape the volume,
+macroeconomics and infrastructure investment. 
+
+My research focuses on how external shocks, especially terms-of-trade shocks, shape the volume,
 modality and social return of infrastructure investment in commodity-exporting
 economies.
 
-I teach Econometrics I and II and Macroeconomics, and I work as an
+I teach Econometrics and Macroeconomics, and I work as an
 Economist at Peru's Ministry of Transport and Communications (MTC),
 focusing on telecommunications investment.
 
 My work emphasizes applied macroeconometrics, using
-Python and R for empirical analysis, and i love $\LaTeX$ for
-writing research.
+Python and R for empirical analysis.
+
+Outside of research, I love listening to music on vinyl records {{< bi vinyl-fill >}}.
 
 Always learning, there are no limits.
 
