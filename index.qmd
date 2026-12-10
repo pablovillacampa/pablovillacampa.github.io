@@ -30,7 +30,8 @@ I teach **Econometrics I and II** and **Macroeconomics**, and I work as an
 focusing on telecommunications investment.
 
 My work emphasizes applied macroeconometrics, using
-Python and R for empirical analysis.
+Python and R for empirical analysis, and i love $\LaTeX$ for
+writing research.
 
 Always learning, there are no limits.
 
@@ -39,12 +40,17 @@ Always learning, there are no limits.
 ## Research Interests
 
 Macroeconomics
+
 Time Series Econometrics
+
 Bayesian Methods 
+
 Data Science
+
 Public - Private Invesment
 
 ## Education
 M.A in Economics, Pontificia Universidad Católica del Perú (PUCP)
+
 B.A in Economics, Universidad Nacional Federico Villarreal (UNFV)
 
