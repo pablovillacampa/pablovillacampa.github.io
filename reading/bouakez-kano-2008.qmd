@@ -5,31 +5,25 @@ date: 2026-12-10
 categories: [Open-Economy Macro, Terms of Trade, Current Account]
 ---
 
-[Article (ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S0164070407001371) ·
-[Conference version (Bank of Canada)](https://www.bankofcanada.ca/wp-content/uploads/2010/08/terms-trade-1.pdf)
-
-::: {.callout-note}
-The equations and the detailed Canadian results below follow the authors'
-Bank of Canada conference version, "Terms of Trade and Current Account
-Fluctuations: Evidence from Canada", which uses the same model. The published
-article extends the test to Australia, Canada and the United Kingdom.
-:::
+[Article (ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S0164070407001371)
 
 ## Question and contribution
 
 The intertemporal approach treats the current account as a consumption-smoothing
 device: a country lends when its income is temporarily high and borrows when it
-is temporarily low. The standard present-value model (PVM) built on this idea
-predicts a current account that is far too smooth compared with the data.
+is temporarily low. Its testable form, the present-value model (PVM), is the
+small open economy version of Campbell's "rainy day" equation. The standard PVM
+is usually rejected for small open economies, and the current account it
+predicts is too smooth, the "excess smoothness puzzle".
 
-Bouakez and Kano ask whether two missing ingredients can fix this:
-variation in the world real interest rate and the real exchange rate, and
-variation in the terms of trade, which brings in the
-Harberger–Laursen–Metzler (HLM) effect. They derive a present-value model
-that nests all these channels, take it to the data with a VAR, and test the
-cross-equation restrictions it implies.
+Bergin and Sheffrin (2000) showed that adding a variable world interest rate
+and real exchange rate improves the fit. Bouakez and Kano go one step further:
+they distinguish exportable from imported goods, which introduces a third
+relative price, the terms of trade, and with it the Harberger–Laursen–Metzler
+(HLM) effect. They derive a closed-form present-value equation that separates
+all these channels and test it for Australia, Canada and the United Kingdom.
 
-## The model
+## The two-period model: intuition
 
 ### Preferences and consumption baskets
 
@@ -37,196 +31,298 @@ A small open economy consumes tradable ($C^T$) and nontradable ($C^N$) goods,
 aggregated with a Cobb-Douglas function:
 
 $$
-C_t = \omega_1 \left(C^{T}_t\right)^{\varepsilon} \left(C^{N}_t\right)^{1-\varepsilon},
-\qquad 0<\varepsilon<1 .
+C_t = \omega_1 \left(C^{T}_t\right)^{\epsilon} \left(C^{N}_t\right)^{1-\epsilon},
+\qquad 0<\epsilon<1 ,
 $$
 
-With the tradable good as numeraire and $Q_t$ the relative price of
-nontradables (the real exchange rate), optimal demands and the
-consumption-based price index are
+where $\epsilon$ is the weight of tradables. With the tradable good as
+numeraire and $Q_t$ the price of nontradables (the real exchange rate),
+demands and the consumption-based price index are
 
 $$
-C^{T}_t = \varepsilon P^{c}_t C_t, \qquad
-Q_t C^{N}_t = (1-\varepsilon) P^{c}_t C_t, \qquad
-P^{c}_t = Q_t^{\,1-\varepsilon}.
+C^{T}_t = \epsilon P^{c}_t C_t, \qquad
+Q_t C^{N}_t = (1-\epsilon) P^{c}_t C_t, \qquad
+P^{c}_t = Q_t^{\,1-\epsilon}.
 $$
 
-The tradable basket combines exportables $X_t$ and importables $M_t$:
+The tradable good is itself a Cobb-Douglas basket of exportables $X_t$ and
+imports $M_t$:
 
 $$
 C^{T}_t = \omega_2\, X_t^{\gamma} M_t^{1-\gamma}, \qquad
-\left(P^{x}_t\right)^{\gamma}\left(P^{m}_t\right)^{1-\gamma} = 1 ,
+P^{x}_t X_t = \gamma C^{T}_t, \qquad
+P^{m}_t M_t = (1-\gamma) C^{T}_t, \qquad
+1 = \left(P^{x}_t\right)^{\gamma}\left(P^{m}_t\right)^{1-\gamma},
 $$
 
-so the terms of trade satisfy
+so the terms of trade can be written as a function of the price of exportables:
 
 $$
-T_t \equiv \frac{P^{x}_t}{P^{m}_t} = \left(P^{x}_t\right)^{\frac{1}{1-\gamma}} .
+P_t \equiv \frac{P^{x}_t}{P^{m}_t} = \left(P^{x}_t\right)^{\frac{1}{1-\gamma}} .
 $$
 
-The parameter $\gamma$ is the share of exportables in tradable consumption.
-It is crucial: when $\gamma$ is close to one, the country consumes mostly what
-it exports, and changes in the terms of trade barely affect its real income.
-
-Households maximize expected utility with constant elasticity of
-intertemporal substitution $\sigma$:
-
-$$
-U_t = E_t \sum_{i=0}^{\infty} \beta^{i}\, \frac{C_{t+i}^{\,1-1/\sigma} - 1}{1-1/\sigma}.
-$$
+The parameter $\gamma$, the weight of exportables in the tradable basket, is
+the key to the paper. The choice of numeraire implies that the terms of trade
+do not change the price of tradables, so they have no effect on the
+consumption-based interest rate. The HLM effect is then the only channel
+through which they act.
 
 ### Budget constraint and Euler equation
 
-The household trades a bond $B_t$ at the world real interest rate $r_t$ and
-receives net exportable output $NY^{x}_t$ and net nontradable output $NY^{n}_t$:
+Households receive endowments of exportable ($NY^x_t$) and nontradable
+($NY^n_t$) net output and trade a one-period bond at the world rate
+$r_{t+1}$. Markets are perfect but incomplete. The intertemporal budget
+constraint is
 
 $$
-B_{t+1} = (1+r_t)B_t + P^{x}_t NY^{x}_t + Q_t NY^{n}_t - P^{x}_t X_t - P^{m}_t M_t - Q_t C^{N}_t .
+P^{c}_t C_t + \frac{P^{c}_{t+1} C_{t+1}}{1+r_{t+1}}
+= P^{x}_t NY^{x}_t + Q_t NY^{n}_t + \frac{P^{x}_{t+1} NY^{x}_{t+1} + Q_{t+1} NY^{n}_{t+1}}{1+r_{t+1}},
 $$
 
-The Euler equation links consumption growth to the consumption-based real
-interest rate, which moves with the real exchange rate:
+and the Euler equation is
+
+$$
+1 = \beta (1+r_{t+1}) \frac{P^{c}_t}{P^{c}_{t+1}} \left(\frac{C_t}{C_{t+1}}\right)^{1/\sigma}.
+$$
+
+The relevant rate for smoothing is the consumption-based real interest rate
+$(1+r_{t+1})P^{c}_t/P^{c}_{t+1}$. In equilibrium $C^{N}_t = NY^{n}_t$, and
+the current account is $CA_t = P^{x}_t NY^{x}_t - C^{T}_t$. Solving the
+model gives a closed form:
+
+$$
+CA_t = P_t^{\,1-\gamma} NY^{x}_t
+- \frac{1}{1 + \beta^{\sigma}(1+r_{t+1})^{\sigma-1}\left(Q_t/Q_{t+1}\right)^{(\sigma-1)(1-\epsilon)}}
+\left[P_t^{\,1-\gamma} NY^{x}_t + \frac{P_{t+1}^{\,1-\gamma} NY^{x}_{t+1}}{1+r_{t+1}}\right].
+$$
+
+This expression contains every channel:
+
+- A rise in the world interest rate has a substitution effect (more saving),
+  an income effect (less saving) and a wealth effect (more saving). With
+  $\sigma = 1$, the first two cancel.
+- A rise in the real exchange rate $Q_t$ also raises the consumption-based
+  interest rate, with similar substitution and income effects.
+- An improvement in the terms of trade raises lifetime income. Since only a
+  fraction of it is consumed today, the current account improves: this is
+  the HLM effect.
+
+## The stochastic infinite-horizon model
+
+Households maximize
+
+$$
+U_t = E_t \sum_{i=0}^{\infty} \beta^{i}\, \frac{C_{t+i}^{\,1-1/\sigma}}{1-1/\sigma},
+\qquad
+B_{t+1} = (1+r_t)B_t + P^{x}_t NY^{x}_t + Q_t NY^{n}_t - P^{c}_t C_t ,
+$$
+
+with the stochastic Euler equation
 
 $$
 1 = \beta\, E_t\!\left[(1+r_{t+1})\, \frac{P^{c}_t}{P^{c}_{t+1}} \left(\frac{C_t}{C_{t+1}}\right)^{1/\sigma}\right].
 $$
 
-Log-linearized, it implies for tradable consumption
+Iterating the budget constraint forward, with the market discount factor
+$R_{t,i} = 1/\prod_{j=t+1}^{t+i}(1+r_j)$ and the transversality condition,
+gives the intertemporal budget constraint
 
 $$
-E_t \Delta c^{T}_{t+1} = \sigma\, E_t \tilde r_{t+1} + (1-\sigma)(1-\varepsilon)\, E_t \Delta q_{t+1} + \text{const.}
+\sum_{i=0}^{\infty} E_t R_{t,i}\, C^{T}_{t+i} = (1+r_t)B_t + \sum_{i=0}^{\infty} E_t R_{t,i}\, P^{x}_{t+i} NY^{x}_{t+i} .
 $$
 
-Expected real depreciation or appreciation therefore tilts the path of
-tradable consumption, unless $\sigma = 1$.
+### Log-linearization
+
+Dividing by $P^{c}_t Y_t$ and taking a first-order expansion around the
+unconditional means (with $\tilde x_t$ the deviation from the mean) gives
+
+$$
+\epsilon\tilde\tau_t - \frac{1-\alpha}{1-\kappa}\tilde\eta_t \approx
+(1-\alpha)e^{r}\tilde b_t + (1-\alpha)e^{r} b\, \tilde r_t
+- \epsilon\tau \sum_{i=1}^{\infty} \alpha^{i} E_t\!\left[\Delta \tilde c^{T}_{t+i} - \tilde r_{t+i}\right]
++ \eta\, \frac{1-\alpha}{1-\kappa} \sum_{i=1}^{\infty} \kappa^{i} E_t\!\left[\Delta\tilde{ny}^{x}_{t+i} + \Delta\tilde p^{x}_{t+i} - \tilde r_{t+i}\right],
+$$
+
+where $\tau = C/Y$, $\eta = P^{x}NY^{x}/(P^{c}Y)$, $b = B/(P^{c}Y)$,
+$\alpha = e^{g_c - r}$ and $\kappa = e^{g_p + g_{ny} - r}$, both below one.
+Under joint log-normality, the Euler equation becomes
+
+$$
+E_t \Delta\tilde c_{t+1} = \sigma E_t \tilde r_{t+1} - \sigma(1-\epsilon) E_t \Delta\tilde q_{t+1},
+\qquad
+E_t \Delta\tilde c^{T}_{t+1} = \sigma E_t \tilde r_{t+1} + (1-\sigma)(1-\epsilon) E_t \Delta\tilde q_{t+1}.
+$$
 
 ### The present-value current account
 
-Combining the log-linearized intertemporal budget constraint with the Euler
-equation gives the key equation of the paper. Define the current account as a
-share of output, $\overline{ca}_t = CA_t/(P^{c}_t Y_t)$, with
-$CA_t = r_t B_t + P^{x}_t NY^{x}_t - C^{T}_t$. Then
+Assuming balanced growth ($\alpha = \kappa$) and using
+$CA_t \equiv r_t B_t + P^{x}_t NY^{x}_t - C^{T}_t$, the current account–output
+ratio is
 
 $$
 \begin{aligned}
-\overline{ca}_t ={}& b\, \tilde r_t
-+ \left[\eta + \varepsilon\tau(\sigma-1)\right] \sum_{i=1}^{\infty} \kappa^{i} E_t \tilde r_{t+i}
-- \eta \sum_{i=1}^{\infty} \kappa^{i} E_t \Delta ny^{x}_{t+i} \\
-&+ \varepsilon\tau(1-\sigma)(1-\varepsilon) \sum_{i=1}^{\infty} \kappa^{i} E_t \Delta q_{t+i}
-- \eta(1-\gamma) \sum_{i=1}^{\infty} \kappa^{i} E_t \Delta p^{x}_{t+i},
+\tilde{ca}_t ={}& b\, \tilde r_t
++ \left[\eta + \epsilon\tau(\sigma-1)\right] \sum_{i=1}^{\infty} \kappa^{i} E_t \tilde r_{t+i}
+- \eta \sum_{i=1}^{\infty} \kappa^{i} E_t \Delta\tilde{ny}^{x}_{t+i} \\
+&+ \epsilon\tau(1-\sigma)(1-\epsilon) \sum_{i=1}^{\infty} \kappa^{i} E_t \Delta\tilde q_{t+i}
+- \eta(1-\gamma) \sum_{i=1}^{\infty} \kappa^{i} E_t \Delta\tilde p_{t+i}.
 \end{aligned}
 $$
 
-where $b$ is net foreign assets over output, $\eta$ is the share of net
-exportable output in output, $\tau = C/Y$, and $\kappa<1$ is a discount factor
-from the linearization. Each term is a separate channel:
-
 | Term | Channel |
 |---|---|
-| $b\,\tilde r_t$ | Current interest income on net foreign assets |
-| $\sum \kappa^{i} E_t \tilde r_{t+i}$ | Substitution, income and wealth effects of future world interest rates |
-| $-\eta \sum \kappa^{i} E_t \Delta ny^{x}_{t+i}$ | Consumption smoothing: the standard PVM |
-| $\sum \kappa^{i} E_t \Delta q_{t+i}$ | Real exchange rate: changes in the consumption-based interest rate |
-| $-\eta(1-\gamma) \sum \kappa^{i} E_t \Delta p^{x}_{t+i}$ | Terms of trade: the HLM effect |
+| $b\,\tilde r_t$ | Instant effect of the current interest rate on net foreign interest payments |
+| $\left[\eta + \epsilon\tau(\sigma-1)\right] \sum \kappa^{i} E_t \tilde r_{t+i}$ | Future interest rates: substitution ($\epsilon\tau\sigma$), income ($-\epsilon\tau$) and wealth ($\eta$) effects |
+| $-\eta \sum \kappa^{i} E_t \Delta\tilde{ny}^{x}_{t+i}$ | Consumption smoothing: the standard PVM |
+| $\epsilon\tau(1-\sigma)(1-\epsilon) \sum \kappa^{i} E_t \Delta\tilde q_{t+i}$ | Real exchange rate: substitution and income effects |
+| $-\eta(1-\gamma) \sum \kappa^{i} E_t \Delta\tilde p_{t+i}$ | Terms of trade: the HLM effect |
 
-The last term is the HLM channel. If the terms of trade are expected to fall,
-today's improvement is temporary, and households save part of it, so the
-current account rises. Its size is governed by $\eta(1-\gamma)$: the
-channel vanishes as $\gamma \to 1$. The standard PVM is the special case
-with constant $r$, $q$ and $p^{x}$.
+Only transitory terms-of-trade shocks move the current account, since a
+permanent shock cannot be smoothed. The HLM term is proportional to
+$1-\gamma$, so it disappears when $\gamma = 1$. Two benchmarks are nested in
+spirit: the standard PVM,
+$\tilde{ca}_t = -\eta \sum_{i\ge1} \kappa^{i} E_t \Delta\tilde{ny}_{t+i}$,
+and the "PVM without TOT", obtained by setting $\gamma = 1$.
 
 ## Econometric strategy
 
 ### VAR and cross-equation restrictions
 
-Let $X_t = [\tilde r_t,\ \Delta ny^{x}_t,\ \Delta q_t,\ \Delta p^{x}_t,\ \overline{ca}_t]'$.
-The authors estimate a VAR,
+Let $X_t = [\tilde r_t,\ \Delta\tilde{ny}^{x}_t,\ \Delta\tilde q_t,\ \Delta\tilde p_t,\ \tilde{ca}_t]'$
+follow a VAR($p$), written in companion form as $Z_t = B Z_{t-1} + \upsilon_t$.
+With $e_k$ the selection vector of the $k$-th variable, the PVM implies
 
 $$
-X_t = A_1 X_{t-1} + \dots + A_p X_{t-p} + v_t ,
+e_5 = b\, e_1 + \Big\{ \left[\eta + \epsilon\tau(\sigma-1)\right] e_1 - \eta\, e_2
++ \epsilon\tau(1-\sigma)(1-\epsilon)\, e_3 - \eta(1-\gamma)\, e_4 \Big\}\,
+\kappa B \left(I_{5p} - \kappa B\right)^{-1}.
 $$
 
-and write it in companion form, $\chi_t = A\chi_{t-1} + v_t$, so that
-$E_t \chi_{t+i} = A^{i}\chi_t$. With $e_k$ the selection vector for the
-$k$-th variable, the present-value model implies the restriction
+These restrictions are tested with a Wald statistic,
 
 $$
-e_5 = b\, e_1 + \Big\{ \left[\eta + \varepsilon\tau(\sigma-1)\right] e_1 - \eta\, e_2
-+ \varepsilon\tau(1-\sigma)(1-\varepsilon)\, e_3 - \eta(1-\gamma)\, e_4 \Big\}\,
-\kappa A \left(I - \kappa A\right)^{-1}.
+(\hat e_5 - e_5)'\, W^{-1} (\hat e_5 - e_5) \sim \chi^{2}(5p),
+\qquad
+W = \frac{\partial \hat e_5}{\partial B}\, V \left(\frac{\partial \hat e_5}{\partial B}\right)',
 $$
 
-In words: the current account forecast that the VAR implies through the model
-must equal the actual current account.
-
-### Tests and model-implied current account
-
-The restrictions are tested with a Wald statistic,
+and the predicted current account is
 
 $$
-W = \left(\hat e_5 - e_5\right)' \, \Omega_W^{-1} \left(\hat e_5 - e_5\right) \;\sim\; \chi^{2}(5p),
+\widehat{ca}_t = b\, e_1 Z_t + \Big\{\cdots\Big\}\, \kappa B \left(I_{5p} - \kappa B\right)^{-1} Z_t .
 $$
 
-where $\Omega_W$ is the delta-method covariance of the implied coefficients.
-The model-implied ("predicted") current account is
+### Parameters
 
-$$
-\widehat{\overline{ca}}_t = b\, e_1 \chi_t + \Big\{\cdots\Big\}\, \kappa \hat A \left(I - \kappa \hat A\right)^{-1} \chi_t ,
-$$
+The ratios $\tau$, $\eta$ and $b$ are taken from the data. The parameters
+$\kappa$, $\sigma$, $\epsilon$ and $\gamma$ are estimated by minimizing the
+RMSE of the predicted current account. Estimating $\gamma$, rather than
+calibrating it, is what lets the data decide whether the terms of trade
+matter.
 
-and its fit is judged by the root mean squared error (RMSE) and the ratio of
-its volatility to that of the actual current account. The preference
-parameters $(\sigma, \varepsilon, \beta, \gamma)$ are chosen to minimize the
-RMSE, since not all of them are identified.
+| Parameter | Australia | Canada | United Kingdom |
+|---|---|---|---|
+| $\tau$ (consumption/output) | 0.583 | 0.469 | 0.603 |
+| $\eta$ (net exportable output/output) | 0.210 | 0.179 | 0.237 |
+| $b$ (foreign assets/output) | −0.320 | −0.269 | −0.610 |
 
-### Data (Canadian version)
+### Data
 
-Quarterly data for 1962Q2–2001Q2 from Statistics Canada and the IMF:
+Quarterly, seasonally adjusted data for Australia (1972Q1–2001Q4), Canada
+(1962Q2–2001Q2) and the United Kingdom (1971Q1–2001Q4):
 
-- World real interest rate: GDP-weighted G-7 real short rate, with expected
-  inflation from an autoregression.
-- Net exportable output: real GDP excluding services, net of investment and
-  government shares, per capita.
-- Real exchange rate: real effective exchange rate of the Canadian dollar.
-- Terms of trade: export to import unit-value ratio. A robustness check uses
-  relative non-energy commodity prices (from 1973Q1).
-- Current account: real trade balance plus net foreign interest payments, over output.
+- World real interest rate: GDP-weighted G-7 short-term real rate, with
+  expected inflation from a sixth-order autoregression.
+- Net exportable output: real GDP minus services output, net of investment
+  and government shares, per capita (population 16+).
+- Real exchange rate: real effective exchange rate relative to G-7 prices.
+- Terms of trade: ratio of export to import prices.
+- Current account: real trade balance plus real net foreign interest
+  payments, over real output.
 
-All series are stationary according to ADF tests, and the Schwarz criterion
-selects one lag in the VAR.
+Output, the real exchange rate and the terms of trade enter in log
+differences, and all series are demeaned. ADF tests reject a unit root in
+almost all cases, and the Schwarz criterion selects one lag.
 
 ## Main results
 
-### Canada (conference version)
+### Australia
 
-| Model | RMSE | Wald statistic | p-value | Volatility ratio |
-|---|---|---|---|---|
-| Standard PVM | 0.0964 | 5.19 | 0.075 | 0.39 |
-| PVM with $r$ and $q$, no terms of trade | 0.0071 | 31.73 | 0.000 | 0.60 |
-| PVM with terms of trade | 0.0070 | 32.50 | 0.000 | 0.61 |
+| | Standard PVM | PVM without TOT | PVM with TOT |
+|---|---|---|---|
+| $\kappa$ | 0.990 | 0.999 | 0.9999 |
+| $\sigma$ | | 0.006 | 0.007 |
+| $\epsilon$ | | 0.509 | 0.506 |
+| $\gamma$ | | | 0.994 |
+| RMSE | 0.0059 | 0.0059 | 0.0059 |
+| Wald statistic (p-value) | 45.60 (0.000) | 31.73 (0.000) | 32.50 (0.000) |
+| Predicted/actual volatility | 0.82 | 0.98 | 0.98 |
 
-- The standard PVM is not rejected at 5 percent, but it explains only about
-  39 percent of the volatility of the current account: it is far too smooth.
-- Adding world interest rates and the real exchange rate improves the fit a
-  lot (60 percent of volatility, RMSE falls from 0.096 to 0.007), but the
-  restrictions are strongly rejected.
-- Adding the terms of trade changes almost nothing. The estimated share of
-  exportables is $\hat\gamma \approx 0.991$, so $1-\gamma \approx 0.009$ and
-  the HLM term is essentially zero.
-- The estimated elasticity of intertemporal substitution is very low
-  ($\hat\sigma \approx 0.008$), with $\hat\varepsilon \approx 0.72$ and
-  $\hat\beta \approx 0.999$.
-- With non-energy commodity prices as the terms-of-trade measure, the result
-  is the same: Wald 24.57 (p = 0.0001) and a volatility ratio of 0.56.
+The standard PVM already reproduces over 80 percent of current account
+volatility, but it is rejected. Adding interest and exchange rates does not
+reduce the RMSE, and with $\hat\gamma = 0.994$ the terms of trade add
+nothing. All three models are rejected.
 
-### Australia, Canada and the United Kingdom (published article)
+### Canada
 
-- Terms-of-trade movements do not affect the current account in a significant
-  way in any of the three countries.
-- The present-value model augmented with the terms of trade is strongly
-  rejected for two of the three countries.
-- The conclusion is that the HLM channel does not rescue the intertemporal
-  model of the current account.
+| | Standard PVM | PVM without TOT | PVM with TOT |
+|---|---|---|---|
+| $\kappa$ | 0.990 | 0.999 | 0.9999 |
+| $\sigma$ | | 0.009 | 0.0001 |
+| $\epsilon$ | | 0.725 | 0.716 |
+| $\gamma$ | | | 0.991 |
+| RMSE | 0.0096 | 0.0071 | 0.0070 |
+| Wald statistic (p-value) | 5.19 (0.075) | 31.73 (0.000) | 32.50 (0.000) |
+| Predicted/actual volatility | 0.39 | 0.60 | 0.61 |
+
+The standard PVM is not rejected at 5 percent, yet it explains only 39 percent
+of current account volatility. Interest and exchange rates improve the fit
+substantially, but the restrictions are strongly rejected. With
+$\hat\gamma = 0.991$, the terms of trade are again irrelevant. The contrast
+between a "passed" test with a poor fit and a "failed" test with a good fit
+leads the authors to question the Wald test as a measure of model performance.
+
+### United Kingdom
+
+| | Standard PVM | PVM without TOT | PVM with TOT |
+|---|---|---|---|
+| $\kappa$ | 0.990 | 0.9998 | 0.9999 |
+| $\sigma$ | | 1.825 | 1.721 |
+| $\epsilon$ (calibrated) | | 0.500 | 0.500 |
+| $\gamma$ | | | 0.497 |
+| RMSE | 0.0142 | 0.0126 | 0.0114 |
+| Wald statistic (p-value) | 21.23 (0.000) | 8.83 (0.066) | 7.41 (0.192) |
+| Predicted/actual volatility | 0.24 | 0.70 | 0.72 |
+
+The standard PVM explains less than 24 percent of volatility and is rejected.
+Interest and exchange rates raise this to 70 percent. Here
+$\hat\gamma = 0.497$ is far from one, so the terms of trade could matter, and
+the model with terms of trade is not rejected. However, $\gamma$ is very
+imprecisely estimated (standard error 9.47) and the fit improves only
+marginally.
+
+Standard errors for the estimated parameters are large in all three
+countries, especially for $\sigma$ and $\gamma$. The Wald statistics reported
+for Australia's two extended models are identical to Canada's in the paper,
+which may be a typo in the original table.
+
+### Overall conclusion
+
+- The standard PVM and the PVM with interest and exchange rates are rejected
+  in all three countries, at least at 10 percent.
+- In Australia and Canada, the terms of trade do not improve the fit, and the
+  extended model is strongly rejected.
+- In the United Kingdom, the model with terms of trade is not rejected, but
+  its fit is only marginally better.
+- Overall, terms-of-trade shocks are quantitatively unimportant for current
+  account fluctuations in these economies. This is consistent with İşcan
+  (2000) and Cashin and McDermott (2002), but partly contradicts Otto (2003),
+  who finds a significant HLM effect in most small open economies, with Canada
+  as an exception.
+
+The authors point to two extensions: separating transitory from permanent
+terms-of-trade shocks, since only the transitory ones should matter, and
+developing more powerful tests for present-value models.
 
 ## My comments
 
@@ -241,15 +337,16 @@ each channel and test it directly.
 Three points stand out. First, the gain in fit comes from the interest rate
 and the real exchange rate, not from the terms of trade: the
 consumption-based real interest rate is the channel that matters. Second, the
-HLM effect is weak because of $\gamma$: when exportables dominate the
-consumption basket, terms-of-trade changes are mostly a relative-price
-change within the basket, not an income shock. Third, the persistence of
-terms-of-trade shocks matters: if shocks are close to permanent, there is
-little to smooth, which is consistent with a small HLM term.
+weak HLM effect is driven by $\gamma$: when exportables dominate the tradable
+basket, terms-of-trade changes are mostly a relative-price change within the
+basket, not an income shock. Third, the method cannot separate transitory from
+permanent shocks, and highly persistent shocks leave little to smooth, which
+is consistent with a small HLM term.
 
 The limitations are clear. The model is an endowment economy, so investment,
-which accounts for a large share of current account variance, is taken as
-given in net output. The Cobb-Douglas structure fixes the elasticities of
-substitution at one, and the calibrated $\gamma$ partly determines the
-answer. A rejection of the cross-equation restrictions also says the model
-is wrong, but not which part.
+which explains a large share of current account variance, is buried in net
+output. The Cobb-Douglas structure fixes the intratemporal elasticities at
+one. The structural parameters are imprecisely estimated, the estimates of
+$\sigma$ are implausibly low for Australia and Canada, and the RMSE criterion
+can trade off economic plausibility for fit. Finally, a rejection of the
+cross-equation restrictions says that the model is wrong, but not which part.
