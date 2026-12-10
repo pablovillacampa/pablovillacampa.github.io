@@ -11,16 +11,20 @@ website:
     left:
       - href: index.qmd
         text: About
-      - href: research.qmd
-        text: Research
+      - text: Research
+        menu:
+          - href: research.qmd
+            text: Papers & Agenda
+          - href: reading.qmd
+            text: Reading Notes
       - href: cv.qmd
         text: CV
-      - href: teaching.qmd
-        text: Teaching & Talks
-      - href: reading.qmd
-        text: Reading Notes
-      - href: notes.qmd
-        text: Class Notes
+      - text: Teaching
+        menu:
+          - href: teaching.qmd
+            text: Teaching & Talks
+          - href: notes.qmd
+            text: Class Notes
       - href: links.qmd
         text: Links
       - href: contact.qmd
