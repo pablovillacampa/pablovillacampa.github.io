@@ -21,42 +21,15 @@ about:
       href: "https://orcid.org/0009-0001-5459-0275"
 ---
 
-I am an economist working at the intersection of **open-economy macroeconomics**
-and **infrastructure investment**. My research asks how external shocks,
-especially terms-of-trade shocks, shape the volume, modality and social return
-of infrastructure investment in commodity-exporting economies, and which
-institutional designs best shield that investment from the cycle.
+I am an economist with a particular interest in open-economy
+macroeconomics and infrastructure investment. My research focuses on
+how external shocks, especially terms-of-trade shocks, shape the volume,
+modality and social return of infrastructure investment in commodity-exporting
+economies.
 
-Since 2024 I have been an **Economic Specialist at Peru's Ministry of Transport
-and Communications (MTC)**, where I appraise and monitor spectrum-linked
-telecommunications investment commitments worth nearly **USD 1.2 billion**.
-Before that, at the National Telecommunications Program (PRONATEL), I built the
-economic and financial models behind regional broadband projects in 21 regions
-of Peru.
-
-I hold an **M.A. in Economics from the Pontificia Universidad Católica del Perú
-(PUCP)**. My thesis on terms-of-trade shocks and the current account was
-published in *Economía* (2024). I am currently applying to Ph.D. programs in
-Economics.
-
-::: {.stats}
-::: {.stat}
-[7+]{.num}
-[years appraising public and PPP investment]{.lbl}
-:::
-::: {.stat}
-[USD 1.2B]{.num}
-[in investment commitments monitored]{.lbl}
-:::
-::: {.stat}
-[21]{.num}
-[regions covered by broadband models]{.lbl}
-:::
-::: {.stat}
-[2024]{.num}
-[peer-reviewed article in *Economía*]{.lbl}
-:::
-:::
+I teach Econometrics I and II and Macroeconomics, and I work as an
+**Economist at Peru's Ministry of Transport and Communications (MTC),
+focusing on telecommunications investment.
 
 ## Research Interests
 
