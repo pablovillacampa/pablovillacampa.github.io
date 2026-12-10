@@ -1,6 +1,5 @@
 ---
 title: "Pablo Villacampa Portuguez"
-subtitle: "Economist · Open-Economy Macroeconomics & Infrastructure Investment"
 image: images/profile.jpg   # TODO: sube tu foto a images/profile.jpg
 about:
   template: trestles
@@ -9,7 +8,7 @@ about:
   links:
     - icon: envelope
       text: Email
-      href: "mailto:pablo.villacampa@pucp.edu.pe"
+      href: "mailto:pablo.villacampa@pucp.edu.pe" 
     - icon: file-earmark-pdf
       text: CV
       href: files/cv.pdf
@@ -20,24 +19,40 @@ about:
       text: ORCID
       href: "https://orcid.org/0009-0001-5459-0275"
 ---
+I'm  an Economist with a particular interest in open-economy
+macroeconomics and infrastructure investment. 
 
-I am an economist with a particular interest in open-economy
-macroeconomics and infrastructure investment. My research focuses on
-how external shocks, especially terms-of-trade shocks, shape the volume,
+My research focuses on how external shocks, especially terms-of-trade shocks, shape the volume,
 modality and social return of infrastructure investment in commodity-exporting
 economies.
 
-I teach Econometrics I and II and Macroeconomics, and I work as an
-**Economist at Peru's Ministry of Transport and Communications (MTC),
+I teach Econometrics and Macroeconomics, and I work as an
+Economist at Peru's Ministry of Transport and Communications (MTC),
 focusing on telecommunications investment.
+
+My work emphasizes applied macroeconometrics, using
+Python and R for empirical analysis.
+
+Outside of research, I love listening to music on vinyl records. 🎶
+
+Always learning, there are no limits.
+
+
 
 ## Research Interests
 
-Open-Economy Macroeconomics · Infrastructure & Public Investment ·
-Public-Private Partnerships · Applied Macroeconometrics · Digital Connectivity
+Macroeconomics
+
+Time Series Econometrics
+
+Bayesian Methods 
+
+Data Science
+
+Public-Private Investment
 
 ## Education
+M.A in Economics, Pontificia Universidad Católica del Perú (PUCP)
 
-**M.A. in Economics**, Pontificia Universidad Católica del Perú (PUCP)
+B.A in Economics, Universidad Nacional Federico Villarreal (UNFV)
 
-**B.A. in Economics**, Universidad Nacional Federico Villarreal (UNFV), top 10% of the class

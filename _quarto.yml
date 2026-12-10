@@ -3,12 +3,12 @@ project:
   output-dir: _site
 
 website:
-  title: "Pablo Villacampa Portuguez"
+  title: "Pablo Villacampa"
   site-url: "https://pablovillacampa.github.io"
   navbar:
     left:
       - href: index.qmd
-        text: Home
+        text: About
       - href: research.qmd
         text: Research
       - href: cv.qmd
