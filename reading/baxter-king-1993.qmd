@@ -1,0 +1,72 @@
+---
+title: "Fiscal Policy in General Equilibrium"
+description: "Marianne Baxter and Robert G. King (1993). American Economic Review, 83(3), 315–334."
+date: 2026-12-10
+categories: [Fiscal Policy, Public Investment, DSGE]
+---
+
+[Article (RePEc)](https://ideas.repec.org/a/aea/aecrev/v83y1993i3p315-34.html)
+
+## Summary
+
+Baxter and King study how government purchases, taxes and public investment
+affect the economy in a quantitative neoclassical model, the same framework
+used in real business cycle research. They run four classic fiscal
+experiments and trace the dynamic responses of output, consumption,
+investment and employment, including the transition between short and long
+run.
+
+## The model
+
+A representative household values consumption and leisure, and firms produce
+with private capital, labor and public capital:
+
+$$
+y_t = A\, k_t^{\theta}\, n_t^{1-\theta}\, k_{g,t}^{\,\theta_g}.
+$$
+
+Government purchases $g_t$ use resources, so the economy-wide constraint is
+
+$$
+c_t + i_t + g_t = y_t ,
+$$
+
+and they are financed either with lump-sum taxes or with distortionary taxes
+on income. Public investment adds to the public capital stock $k_{g,t}$,
+which raises the productivity of private inputs.
+
+## Main results
+
+- A permanent increase in government purchases financed with lump-sum taxes
+  can produce output multipliers above one, both in the short and in the long
+  run. The mechanism is a negative wealth effect: households feel poorer, work
+  more and, as labor rises, the return to capital rises and investment follows.
+- Permanent changes in purchases have larger effects than temporary ones.
+- How spending is financed matters more than the resource cost itself: with
+  distortionary taxes, the same increase in spending can reduce output.
+- Public investment has large effects on private output and investment,
+  because public capital raises the productivity of private capital and labor.
+
+## My comments
+
+This paper is the starting point of the modern general equilibrium analysis
+of fiscal policy. Its main contribution is to show that the effects of
+government spending depend on the dynamic interaction between capital and
+labor, and on financing, rather than on a simple Keynesian multiplier.
+
+Its strengths are its transparency and the variety of experiments. Comparing
+temporary and permanent changes, and lump-sum and distortionary financing,
+in the same model makes the role of each assumption clear. The treatment of
+public capital as an input in production was especially influential.
+
+The limits are those of the frictionless neoclassical model. Positive
+multipliers rely on a strong wealth effect on labor supply, so consumption
+falls after a spending increase, which conflicts with much of the later VAR
+evidence. There are also no nominal rigidities, liquidity constraints or open
+economy features.
+
+For my research, this is the most relevant paper on the macroeconomic return
+of public infrastructure. Combining the Baxter–King treatment of public
+capital with a small open economy exposed to terms-of-trade shocks, as in
+[Mendoza (1995)](mendoza-1995.qmd), would let me study how the external cycle
+changes the timing and return of infrastructure investment in Peru.

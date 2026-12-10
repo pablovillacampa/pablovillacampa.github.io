@@ -1,0 +1,68 @@
+---
+title: "Terms of Trade and Current Account Fluctuations: The Harberger-Laursen-Metzler Effect Revisited"
+description: "Hafedh Bouakez and Takashi Kano (2008). Journal of Macroeconomics, 30(1), 260–281."
+date: 2026-12-10
+categories: [Open-Economy Macro, Terms of Trade, Current Account]
+---
+
+[Article (ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S0164070407001371)
+
+## Summary
+
+The intertemporal approach predicts that the current account works as a
+buffer: a country saves when net output is temporarily high and borrows when
+it is temporarily low. The standard present-value model built on this idea
+has a mixed empirical record. Bouakez and Kano ask whether adding
+terms-of-trade movements, and with them the Harberger–Laursen–Metzler (HLM)
+channel, improves the model's fit.
+
+They derive a testable present-value model of the current account that
+includes the HLM effect, so that a temporary terms-of-trade improvement
+strengthens the current account, and test it for Australia, Canada and the
+United Kingdom.
+
+## The model
+
+The benchmark present-value relation states that the current account equals
+the expected present value of future declines in net output
+$z_t = y_t - i_t - g_t$:
+
+$$
+ca_t = -\sum_{j=1}^{\infty} \left(\frac{1}{1+r}\right)^{j} E_t\, \Delta z_{t+j} .
+$$
+
+The authors extend this relation so that expected changes in the terms of
+trade also enter, through their effect on the consumption-based real interest
+rate and on real income. The restrictions the model imposes on a VAR in the
+current account, net output and the terms of trade are then tested formally.
+
+## Main results
+
+- Terms-of-trade movements do not affect the current account in a significant
+  way in the three countries studied.
+- The present-value model augmented with the terms of trade is strongly
+  rejected for two of the three countries.
+- Adding the HLM channel, therefore, does not rescue the intertemporal model
+  of the current account.
+
+## My comments
+
+This paper is a useful counterweight to the theoretical literature. Where
+[Svensson and Razin (1983)](svensson-razin-1983.qmd) show that the HLM effect
+should depend on the persistence of shocks, and
+[Mendoza (1995)](mendoza-1995.qmd) finds a positive but weak correlation in a
+calibrated model, Bouakez and Kano test the mechanism directly and find
+little support for it in three commodity-intensive advanced economies.
+
+Its main strength is that the test is tightly derived from theory: the VAR
+restrictions come straight from the model, so a rejection has a clear
+meaning. The main limitation is that the present-value approach is a
+partial-equilibrium test. It takes net output as given, ignores the response
+of investment to terms-of-trade shocks and may be sensitive to how the
+interest rate and the terms of trade are measured.
+
+For my research, the paper raises a key question: is the HLM effect stronger
+in a developing commodity exporter like Peru, where terms-of-trade shocks are
+larger and more frequent? Applying the same test to Peru, and contrasting it
+with the savings–investment evidence from my thesis, would be a direct
+extension.

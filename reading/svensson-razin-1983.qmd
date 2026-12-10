@@ -1,0 +1,80 @@
+---
+title: "The Terms of Trade and the Current Account: The Harberger-Laursen-Metzler Effect"
+description: "Lars E. O. Svensson and Assaf Razin (1983). Journal of Political Economy, 91(1), 97–125. DOI: 10.1086/261130"
+date: 2026-12-10
+categories: [Open-Economy Macro, Terms of Trade, Current Account]
+---
+
+DOI: [10.1086/261130](https://doi.org/10.1086/261130)
+
+## Summary
+
+In 1950, Harberger and, separately, Laursen and Metzler argued that a deterioration in
+the terms of trade lowers real income and, because the marginal propensity to
+spend is below one, reduces saving and worsens the current account. This is
+the Harberger–Laursen–Metzler (HLM) effect. Svensson and Razin revisit the
+argument in an intertemporal optimizing model of a small open economy, where
+saving decisions depend on the whole path of income and prices, not only on
+current income.
+
+Their central message is that the sign and size of the HLM effect depend on
+whether the terms-of-trade change is temporary, permanent or expected in the
+future.
+
+## The model
+
+A small open economy receives an endowment of exportables and imports
+consumption goods, borrowing and lending at a given world interest rate $r$.
+Using the expenditure function $e(p_t, u_t)$, where $p_t$ is the relative
+price of imports, the intertemporal budget constraint is
+
+$$
+\sum_{t=0}^{\infty} \left(\frac{1}{1+r}\right)^{t} \left[\, y(p_t) - e(p_t, u_t) \,\right] = 0,
+$$
+
+and the current account each period equals income minus spending:
+
+$$
+CA_t = y(p_t) - e(p_t, u_t) + r B_t .
+$$
+
+The authors analyze both a two-period version and an infinite-horizon version
+in which the rate of time preference may depend on the level of welfare
+(Uzawa-type preferences).
+
+## Main results
+
+- A temporary deterioration in the terms of trade lowers current income more
+  than permanent income. Households borrow to smooth consumption, so the
+  current account worsens: the HLM effect holds.
+- A deterioration expected for the future does the opposite: households save
+  today, so the current account improves.
+- A permanent deterioration lowers income in all periods. With a constant rate
+  of time preference, spending adjusts one for one and the current account is
+  unaffected. With time preference that depends on welfare, the result depends
+  on how impatience responds to lower welfare.
+
+## My comments
+
+This is the paper that brought the HLM effect into the intertemporal approach
+to the current account. Together with [Persson and Svensson
+(1985)](https://ideas.repec.org/a/ucp/jpolec/v93y1985i1p43-65.html), it replaced a static Keynesian relation with a forward-looking one in
+which persistence and expectations are central.
+
+Its strength is the clarity of the main insight: the same terms-of-trade
+shock can have opposite effects on the current account depending on its
+expected duration. This turns the HLM effect into an empirical question about
+the persistence of shocks, which is exactly what later quantitative work, such
+as [Mendoza (1995)](mendoza-1995.qmd), went on to test.
+
+The limits are those of an endowment economy. There is no investment, so the
+model cannot capture the investment response to terms-of-trade shocks, which
+is large in commodity exporters. It also has perfect foresight and perfect
+capital mobility, and no nontradable goods, so it says little about the real
+exchange rate.
+
+This paper is the theoretical foundation of my M.A. thesis on the
+savings–investment channel in Peru. Its prediction that temporary shocks
+should move the current account more than permanent ones is directly
+testable with Peruvian data, and adding investment is the natural step to
+connect it with my interest in infrastructure.
