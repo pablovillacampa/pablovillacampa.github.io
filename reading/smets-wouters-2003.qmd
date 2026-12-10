@@ -1,11 +1,11 @@
 ---
 title: "An Estimated Dynamic Stochastic General Equilibrium Model of the Euro Area"
-description: "Frank Smets and Raf Wouters (2003). Journal of the European Economic Association, 1(5), 1123–1175."
+description: "Frank Smets and Raf Wouters (2003). Journal of the European Economic Association, 1(5), 1123–1175. DOI: 10.1162/154247603770383415"
 date: 2026-12-10
 categories: [DSGE, Bayesian Methods, Monetary Policy]
 ---
 
-[DOI: 10.1162/154247603770383415](https://doi.org/10.1162/154247603770383415)
+DOI: [10.1162/154247603770383415](https://doi.org/10.1162/154247603770383415)
 
 ## Summary
 

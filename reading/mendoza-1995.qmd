@@ -1,11 +1,11 @@
 ---
 title: "The Terms of Trade, the Real Exchange Rate, and Economic Fluctuations"
-description: "Enrique G. Mendoza (1995). International Economic Review, 36(1), 101–137."
+description: "Enrique G. Mendoza (1995). International Economic Review, 36(1), 101–137. DOI: 10.2307/2527429"
 date: 2026-12-10
 categories: [Open-Economy Macro, Terms of Trade, Business Cycles]
 ---
 
-[Article (JSTOR)](https://www.jstor.org/stable/2527429) · [DOI: 10.2307/2527429](https://doi.org/10.2307/2527429)
+[Article (JSTOR)](https://www.jstor.org/stable/2527429) · DOI: [10.2307/2527429](https://doi.org/10.2307/2527429)
 
 ## Summary
 

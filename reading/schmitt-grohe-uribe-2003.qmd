@@ -1,0 +1,97 @@
+---
+title: "Closing Small Open Economy Models"
+description: "Stephanie Schmitt-Grohé and Martín Uribe (2003). Journal of International Economics, 61(1), 163–185. DOI: 10.1016/S0022-1996(02)00056-9"
+date: 2026-12-10
+categories: [Open-Economy Macro, DSGE, Methods]
+---
+
+DOI: [10.1016/S0022-1996(02)00056-9](https://doi.org/10.1016/S0022-1996(02)00056-9)
+
+## Summary
+
+In the standard small open economy model with incomplete asset markets, the
+household borrows and lends at an exogenous world interest rate $r^{*}$ with
+$\beta(1+r^{*}) = 1$. This creates a technical problem: the steady state
+depends on initial conditions, and net foreign debt follows a random walk.
+Log-linear approximations around a steady state are then unreliable, because
+the economy never returns to it.
+
+Schmitt-Grohé and Uribe compare five ways of "closing" the model, that is,
+of making it stationary, and ask whether the choice matters for business-cycle
+dynamics. The answer is that it barely does.
+
+## The baseline economy
+
+Households have GHH preferences, which remove the wealth effect on labor supply:
+
+$$
+U = E_0 \sum_{t=0}^{\infty} \beta^{t}\, \frac{\left[c_t - \omega^{-1} h_t^{\omega}\right]^{1-\gamma} - 1}{1-\gamma}.
+$$
+
+Output is produced with capital and labor, $y_t = A_t k_t^{\alpha} h_t^{1-\alpha}$,
+and investment faces adjustment costs. The household's budget constraint, in
+terms of foreign debt $d_t$, is
+
+$$
+d_t = (1 + r_{t-1})\, d_{t-1} - y_t + c_t + i_t + \frac{\phi}{2}\left(k_{t+1} - k_t\right)^2 .
+$$
+
+The model is calibrated to Canada, following Mendoza (1991).
+
+## Five ways to close the model
+
+1. **Endogenous discount factor (Uzawa preferences).** The discount factor falls
+   as consumption rises, so impatience pins down steady-state debt:
+   $$
+   \theta_{t+1} = \beta(c_t, h_t)\,\theta_t, \qquad
+   \beta(c, h) = \left[1 + c - \omega^{-1} h^{\omega}\right]^{-\psi_1}.
+   $$
+2. **Debt-elastic interest-rate premium.** The country pays more as its debt rises:
+   $$
+   r_t = r^{*} + \psi_2\left(e^{\,d_t - \bar{d}} - 1\right).
+   $$
+3. **Portfolio adjustment costs.** Holding debt different from its long-run
+   level is costly: $\frac{\psi_3}{2}\left(d_t - \bar{d}\right)^2$.
+4. **Complete asset markets.** Perfect risk sharing ties the marginal utility of
+   consumption to a constant, $\lambda_t = \psi_4$.
+5. **No stationarity-inducing device.** The benchmark with a unit root, used only
+   for comparison.
+
+## Main results
+
+- All four stationary specifications deliver virtually identical dynamics at
+  business-cycle frequencies, measured by second moments and impulse responses.
+- The only noticeable difference is that complete markets produce smoother
+  consumption.
+- The model without any device has a unit root, but at business-cycle
+  horizons it also looks very similar to the others.
+- Since the choice does not matter quantitatively, researchers can pick the
+  most convenient option. The debt-elastic premium (model 2) and portfolio
+  costs (model 3) are the easiest to implement.
+
+## My comments
+
+This is a short, practical paper that became one of the most cited in open
+economy macroeconomics, because it solved a problem every researcher in the
+field faces. Its value lies in giving a clear answer: the closing device is a
+technical choice, not an economic one, at least for business-cycle moments.
+
+The main strength is its clarity. Each specification is written in a few
+equations, calibrated in the same way, and compared side by side. It also
+offers a clean link between two traditions: the endogenous discount factor
+used by Mendoza (1991, 1995) and the interest-rate premium that later became
+standard in estimated models.
+
+The limits come from the question itself. The comparison is for a simple real
+model with small, temporary shocks. With large shocks, occasionally binding
+borrowing constraints or questions about the level of debt and welfare, the
+closing device can matter. In particular, the debt-elastic premium has an
+economic interpretation of its own (country risk), and in models of sovereign
+spreads it is no longer a neutral technical device.
+
+For my research, the paper is directly useful. Mendoza (1995) closes his model
+with an endogenous discount factor, while most estimated small open economy
+DSGE models use a debt-elastic premium. Knowing that both deliver similar
+dynamics lets me choose the simplest option when building a model for Peru
+with terms-of-trade shocks, and treat the premium as a channel worth
+estimating, since country risk is relevant for commodity exporters.

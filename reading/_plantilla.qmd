@@ -1,6 +1,6 @@
 ---
 title: "Título del paper"
-description: "Autor(es) (año). Revista o working paper."
+description: "Autor(es) (año). Revista. DOI: 10.xxxx/xxxxx"
 date: 2026-12-10
 categories: [Macroeconomics]
 ---
@@ -14,7 +14,7 @@ CÓMO AGREGAR UN PAPER:
 Los archivos que empiezan con "_" no se publican, por eso esta plantilla no aparece en la web.
 -->
 
-[PDF](/files/papers/nombre-del-archivo.pdf) · [Enlace original](https://doi.org/...)
+DOI: [10.xxxx/xxxxx](https://doi.org/10.xxxx/xxxxx)
 
 ## Summary
 
