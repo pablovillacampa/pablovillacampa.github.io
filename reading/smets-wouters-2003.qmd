@@ -95,7 +95,7 @@ possible to take a large structural model to the data.
 The main strengths are transparency and fit. Every shock has an economic
 interpretation, so the model can tell a story about each episode, and the
 fit is good enough to forecast. The paper also became the standard benchmark:
-its U.S. counterpart, Smets and Wouters (2007, *AER*), is still the reference
+its U.S. counterpart, [Smets and Wouters (2007, *AER*)](https://doi.org/10.1257/aer.97.3.586), is still the reference
 specification for medium-scale models.
 
 The weaknesses are well known. Many shocks, especially the markup shocks, are
@@ -105,8 +105,8 @@ lacks a financial sector and treats the euro area as a closed economy, which
 limits its use for the 2008 crisis and for open economies.
 
 For my research, the paper is the natural starting point to estimate a small
-open economy DSGE model for Peru. Open-economy extensions, such as Adolfson,
-Laséen, Lindé and Villani (2007, *JIE*), add imports, exports, incomplete
+open economy DSGE model for Peru. Open-economy extensions, such as [Adolfson,
+Laséen, Lindé and Villani (2007, *JIE*)](https://doi.org/10.1016/j.jinteco.2007.01.003), add imports, exports, incomplete
 exchange-rate pass-through and foreign shocks. Adding terms-of-trade shocks
 and public infrastructure investment to that structure, and estimating it
 with Bayesian methods, would connect this line of work with my interest in how

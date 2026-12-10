@@ -36,7 +36,7 @@ $$
 d_t = (1 + r_{t-1})\, d_{t-1} - y_t + c_t + i_t + \frac{\phi}{2}\left(k_{t+1} - k_t\right)^2 .
 $$
 
-The model is calibrated to Canada, following Mendoza (1991).
+The model is calibrated to Canada, following [Mendoza (1991)](https://ideas.repec.org/a/aea/aecrev/v81y1991i4p797-818.html).
 
 ## Five ways to close the model
 
@@ -79,7 +79,7 @@ technical choice, not an economic one, at least for business-cycle moments.
 The main strength is its clarity. Each specification is written in a few
 equations, calibrated in the same way, and compared side by side. It also
 offers a clean link between two traditions: the endogenous discount factor
-used by Mendoza (1991, 1995) and the interest-rate premium that later became
+used by Mendoza ([1991](https://ideas.repec.org/a/aea/aecrev/v81y1991i4p797-818.html), [1995](mendoza-1995.qmd)) and the interest-rate premium that later became
 standard in estimated models.
 
 The limits come from the question itself. The comparison is for a simple real
@@ -89,7 +89,7 @@ closing device can matter. In particular, the debt-elastic premium has an
 economic interpretation of its own (country risk), and in models of sovereign
 spreads it is no longer a neutral technical device.
 
-For my research, the paper is directly useful. Mendoza (1995) closes his model
+For my research, the paper is directly useful. [Mendoza (1995)](mendoza-1995.qmd) closes his model
 with an endogenous discount factor, while most estimated small open economy
 DSGE models use a debt-elastic premium. Knowing that both deliver similar
 dynamics lets me choose the simplest option when building a model for Peru
