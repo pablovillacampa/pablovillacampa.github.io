@@ -1,0 +1,113 @@
+---
+title: "An Estimated Dynamic Stochastic General Equilibrium Model of the Euro Area"
+description: "Frank Smets and Raf Wouters (2003). Journal of the European Economic Association, 1(5), 1123–1175."
+date: 2026-12-10
+categories: [DSGE, Bayesian Methods, Monetary Policy]
+---
+
+[DOI: 10.1162/154247603770383415](https://doi.org/10.1162/154247603770383415)
+
+## Summary
+
+Smets and Wouters build a medium-scale New Keynesian DSGE model of the euro
+area and estimate it with Bayesian methods on quarterly data for seven
+macroeconomic series: GDP, consumption, investment, employment, the real wage,
+inflation and the short-term nominal interest rate. The paper shows that a
+fully microfounded model, with enough real and nominal frictions and a rich
+set of structural shocks, can fit the data about as well as unrestricted
+vector autoregressions. That result changed how central banks build and use
+their policy models.
+
+## The model
+
+The model extends the Christiano, Eichenbaum and Evans framework. Its main
+frictions are:
+
+- Sticky prices and sticky wages (Calvo), with partial indexation to past inflation.
+- External habit formation in consumption.
+- Investment adjustment costs and variable capital utilization.
+- Fixed costs in production.
+
+It is driven by ten structural shocks: productivity, labor supply,
+preferences, investment-specific technology, government spending, the
+equity premium, price markups, wage markups, the inflation objective and
+monetary policy.
+
+In log-linear form (simplified notation), habit formation makes consumption
+depend on its past and expected future values:
+
+$$
+c_t = \frac{h}{1+h}\, c_{t-1} + \frac{1}{1+h}\, E_t c_{t+1}
+- \frac{1-h}{(1+h)\sigma_c}\left(r_t - E_t \pi_{t+1}\right) + \varepsilon^{b}_t .
+$$
+
+Price indexation produces a hybrid New Keynesian Phillips curve, where
+inflation depends on past and expected inflation and on real marginal cost
+$mc_t$:
+
+$$
+\pi_t = \frac{\beta}{1+\beta\gamma_p}\, E_t \pi_{t+1} + \frac{\gamma_p}{1+\beta\gamma_p}\, \pi_{t-1}
++ \frac{(1-\beta\xi_p)(1-\xi_p)}{(1+\beta\gamma_p)\,\xi_p}\, mc_t + \eta^{p}_t ,
+$$
+
+where $\xi_p$ is the Calvo probability of not resetting prices and $\gamma_p$
+the degree of indexation. Monetary policy follows a Taylor-type rule with
+interest-rate smoothing:
+
+$$
+r_t = \rho\, r_{t-1} + (1-\rho)\left[\bar{\pi}_t + r_\pi\left(\pi_{t-1}-\bar{\pi}_t\right) + r_y\, \tilde{y}_t\right]
++ r_{\Delta\pi}\, \Delta\pi_t + r_{\Delta y}\, \Delta\tilde{y}_t + \eta^{r}_t .
+$$
+
+## Estimation
+
+The model is written in state-space form, the likelihood is evaluated with the
+Kalman filter, and priors are combined with the likelihood through Bayes' rule:
+
+$$
+p(\theta \mid Y^{T}) \propto \mathcal{L}(Y^{T} \mid \theta)\, p(\theta).
+$$
+
+The posterior is simulated with the Metropolis–Hastings algorithm. Models are
+compared through their marginal likelihood, which lets the authors test the
+DSGE model against VARs and against versions without key frictions.
+
+## Main results
+
+- The estimated model is competitive with VARs and BVARs in terms of marginal
+  likelihood, a striking result for a structural model at the time.
+- Nominal rigidities are substantial for both prices and wages, and
+  indexation to past inflation is relevant.
+- Real frictions (habit formation and investment adjustment costs) are needed
+  to match the persistence of consumption and investment.
+- Supply-side shocks (productivity and labor supply) drive output in the
+  medium run, while monetary policy and demand shocks matter in the short run.
+  Markup shocks explain a large share of inflation variability.
+
+## My comments
+
+This paper marks the moment when estimated DSGE models became practical tools
+for policy analysis. Its contribution is as much methodological as economic:
+it showed that Bayesian estimation, with priors to discipline weakly
+identified parameters and the marginal likelihood to compare models, makes it
+possible to take a large structural model to the data.
+
+The main strengths are transparency and fit. Every shock has an economic
+interpretation, so the model can tell a story about each episode, and the
+fit is good enough to forecast. The paper also became the standard benchmark:
+its U.S. counterpart, Smets and Wouters (2007, *AER*), is still the reference
+specification for medium-scale models.
+
+The weaknesses are well known. Many shocks, especially the markup shocks, are
+hard to interpret and may absorb misspecification. Some parameters are weakly
+identified, so the posterior can largely reflect the prior. The model also
+lacks a financial sector and treats the euro area as a closed economy, which
+limits its use for the 2008 crisis and for open economies.
+
+For my research, the paper is the natural starting point to estimate a small
+open economy DSGE model for Peru. Open-economy extensions, such as Adolfson,
+Laséen, Lindé and Villani (2007, *JIE*), add imports, exports, incomplete
+exchange-rate pass-through and foreign shocks. Adding terms-of-trade shocks
+and public infrastructure investment to that structure, and estimating it
+with Bayesian methods, would connect this line of work with my interest in how
+external shocks affect investment.
