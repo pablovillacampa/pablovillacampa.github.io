@@ -3,7 +3,7 @@ project:
   output-dir: _site
 
 website:
-  title: "Pablo Villacampa"
+  title: "Pablo Villacampa Portuguez"
   site-url: "https://pablovillacampa.github.io"
   navbar:
     left:
