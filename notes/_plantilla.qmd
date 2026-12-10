@@ -1,0 +1,19 @@
+---
+title: "Tema de la clase"
+description: "Curso · Universidad"
+date: 2026-12-10
+categories: [Econometrics]
+---
+
+<!--
+CÓMO AGREGAR UNA NOTA DE CLASE:
+1. Sube el PDF a la carpeta files/notes/.
+2. Copia este archivo dentro de la carpeta notes/ con un nombre nuevo,
+   por ejemplo notes/econometria-1-mco.qmd (sin el guion bajo inicial).
+3. Cambia el título, la descripción, la fecha, la categoría y el nombre del PDF.
+También puedes escribir la nota directamente aquí, incluso con ecuaciones: $y = X\beta + \varepsilon$
+-->
+
+[Download PDF](/files/notes/nombre-del-archivo.pdf)
+
+Breve descripción de lo que cubre esta nota.

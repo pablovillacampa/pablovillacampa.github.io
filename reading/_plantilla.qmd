@@ -1,0 +1,25 @@
+---
+title: "Título del paper"
+description: "Autor(es) (año). Revista o working paper."
+date: 2026-12-10
+categories: [Macroeconomics]
+---
+
+<!--
+CÓMO AGREGAR UN PAPER:
+1. (Opcional) Sube el PDF a la carpeta files/papers/.
+2. Copia este archivo dentro de la carpeta reading/ con un nombre nuevo,
+   por ejemplo reading/2026-12-mendoza-1995.qmd (sin el guion bajo inicial).
+3. Cambia el título, la descripción, la fecha, las categorías y tus comentarios.
+Los archivos que empiezan con "_" no se publican, por eso esta plantilla no aparece en la web.
+-->
+
+[PDF](/files/papers/nombre-del-archivo.pdf) · [Enlace original](https://doi.org/...)
+
+## Summary
+
+Escribe aquí de qué trata el paper.
+
+## My comments
+
+Escribe aquí tus comentarios: qué te pareció, qué aprendiste, qué extenderías.

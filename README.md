@@ -13,3 +13,7 @@
 
 ## Vista previa local (opcional)
 Instala Quarto (https://quarto.org) y ejecuta `quarto preview`.
+
+## Agregar papers comentados y notas de clase
+- Papers: copia `reading/_plantilla.qmd` dentro de `reading/` con otro nombre (sin `_` al inicio) y edítalo. El PDF va en `files/papers/`.
+- Notas de clase: copia `notes/_plantilla.qmd` dentro de `notes/` con otro nombre y edítalo. El PDF va en `files/notes/`.

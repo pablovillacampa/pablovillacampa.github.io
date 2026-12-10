@@ -1,0 +1,12 @@
+---
+title: "Class Notes"
+subtitle: "Lecture notes and teaching material"
+listing:
+  contents: notes
+  sort: "date desc"
+  type: table
+  categories: true
+  sort-ui: false
+  filter-ui: true
+  fields: [date, title, description, categories]
+---

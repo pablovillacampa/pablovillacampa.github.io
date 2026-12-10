@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - "files/**"
 
 website:
   title: "Pablo Villacampa Portuguez"
@@ -15,6 +17,10 @@ website:
         text: CV
       - href: teaching.qmd
         text: Teaching & Talks
+      - href: reading.qmd
+        text: Reading Notes
+      - href: notes.qmd
+        text: Class Notes
       - href: links.qmd
         text: Links
       - href: contact.qmd
