@@ -17,9 +17,9 @@ website:
         text: Teaching & Talks
       - href: links.qmd
         text: Links
+      - href: contact.qmd
+        text: Contact
     right:
-      - icon: envelope
-        href: "mailto:pablo.villacampa@pucp.edu.pe"
       - icon: github
         href: "https://github.com/pablovillacampa"
   page-footer:

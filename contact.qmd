@@ -1,0 +1,11 @@
+---
+title: "Contact"
+---
+
+I am happy to hear from colleagues, students and anyone interested in my work.
+
+- Email: [pablo.villacampa@pucp.edu.pe](mailto:pablo.villacampa@pucp.edu.pe)
+- Alternative email: [villacampaportuguez@gmail.com](mailto:villacampaportuguez@gmail.com)
+- GitHub: [github.com/pablovillacampa](https://github.com/pablovillacampa)
+- ORCID: [0009-0001-5459-0275](https://orcid.org/0009-0001-5459-0275)
+- Location: Lima, Peru
