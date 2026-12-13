@@ -3,8 +3,8 @@ title: "Pablo Villacampa Portuguez"
 image: images/profile.jpg
 about:
   template: trestles
-  image-shape: round
-  image-width: 14em
+  image-shape: rectangle
+  image-width: 16em
   links:
     - icon: envelope
       text: Email
