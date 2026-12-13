@@ -1,6 +1,6 @@
 ---
 title: "Pablo Villacampa Portuguez"
-image: images/profile.jpg
+image: images/pablo-catedral.jpg
 about:
   template: trestles
   image-shape: rectangle
