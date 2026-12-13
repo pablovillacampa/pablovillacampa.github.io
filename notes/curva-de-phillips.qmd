@@ -5,7 +5,7 @@ date: 2026-12-13
 categories: [Macroeconomics]
 ---
 
-[Descargar PDF](/files/notes/curva-de-phillips.pdf){.btn .btn-primary}
+[Descargar PDF](/files/notes/curva-de-phillips-2026-12.pdf){.btn .btn-primary}
 
 Notas de clase que explican qué es la curva de Phillips, de dónde surge, por
 qué funciona en el corto plazo y falla en el largo plazo, y qué lecciones dejó
@@ -31,13 +31,13 @@ $$
 4. ¿Por qué existe la relación? El mecanismo económico
 5. La curva de Phillips aumentada con expectativas
 6. Los años setenta: la estanflación
-7. La desinflación de los ochenta y el ratio de sacrificio
+7. La desinflación de los ochenta
 8. Expectativas racionales y credibilidad
 9. La curva de Phillips en la actualidad
 10. Aplicación al caso peruano
 11. Implicancias para la política económica
 12. Conclusiones
 
-<object data="/files/notes/curva-de-phillips.pdf" type="application/pdf" width="100%" height="800px">
-  <p>Tu navegador no puede mostrar el PDF. <a href="/files/notes/curva-de-phillips.pdf">Descárgalo aquí</a>.</p>
+<object data="/files/notes/curva-de-phillips-2026-12.pdf" type="application/pdf" width="100%" height="800px">
+  <p>Tu navegador no puede mostrar el PDF. <a href="/files/notes/curva-de-phillips-2026-12.pdf">Descárgalo aquí</a>.</p>
 </object>
